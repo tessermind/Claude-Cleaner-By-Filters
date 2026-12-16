@@ -67,6 +67,7 @@ The claude.ai sidebar still shows deleted chats until you reload the page.
 - Ten of the eleven built-in presets skip chats that belong to a project, and six of them also skip chats with code, artifacts or attached files.
 - With no filter turned on, nothing is selected for deletion.
 - Before deleting, the extension shows how many chats it will delete and waits for you to confirm. The focus is on **Cancel**, so pressing Enter by accident doesn't delete anything.
+- Right before deleting, the extension reloads the chat list and skips chats that were starred or deleted after the scan.
 - If some chats can't be read for the backup, the extension tells you how many and asks again before deleting.
 
 To keep a chat no matter what filters you use, star it on claude.ai.
@@ -138,7 +139,7 @@ The extension is free. If it saved you time, you can support its development on 
 
 **I deleted a chat by mistake.** claude.ai has no trash bin, so the chat can't be restored there. Its full text is in the backup JSON file in your Downloads folder, if the backup option was on.
 
-**How do I remove the stored statistics?** The extension keeps them in claude.ai's site storage, so removing the extension doesn't delete them. Clear site data for claude.ai in Chrome settings (Privacy and security → Site settings → claude.ai → Delete data). This also signs you out of claude.ai.
+**How do I remove the stored statistics?** Click **Clear saved data** at the bottom of the filter list. The extension keeps the statistics in claude.ai's site storage, so removing the extension alone doesn't delete them; clear them with that button first.
 
 **Something doesn't work.** Open an [issue on GitHub](https://github.com/tessermind/Claude-Cleaner-By-Filters/issues) and describe what you did and what happened. Don't paste chat text or backups into the issue.
 

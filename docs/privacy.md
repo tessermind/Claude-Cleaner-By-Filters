@@ -24,7 +24,7 @@ Everything stays in your browser, in the site storage of claude.ai:
 - For each chat, statistics such as message counts and dates, the first 300 characters of the first message, up to 40,000 characters of your messages and up to 80,000 characters of the whole chat in lowercase (used by the word filters), and attached file names. This lets filters work without downloading every chat again.
 - Your filter settings, your own presets, the table layout, the interface language and the backup option.
 
-The stored text is removed when a chat disappears from claude.ai at the next full scan, or when you clear site data for claude.ai in Chrome (Settings → Privacy and security → Site settings → claude.ai → Delete data). Removing the extension does not clear this storage by itself.
+You can delete the chat statistics and text at any time with the **Clear saved data** button at the bottom of the filter list. The stored text of a chat is also removed when the chat disappears from claude.ai, at the next scan, and when you clear site data for claude.ai in Chrome. Removing the extension does not clear this storage by itself, so use the button first.
 
 ## What it sends
 

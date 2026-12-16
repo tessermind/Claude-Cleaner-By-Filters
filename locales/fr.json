@@ -1,12 +1,14 @@
 {
   "ext.description": "Trouvez et supprimez en masse les chats claude.ai inutiles avec 35 filtres : taille, contenu, date, outils. Favoris préservés.",
   "ext.action": "Nettoyer les chats claude.ai",
-  "chats": { "one": "{n} chat", "many": "{n} chats", "other": "{n} chats" },
+  "chats": {
+    "one": "{n} chat",
+    "many": "{n} chats",
+    "other": "{n} chats"
+  },
   "err.rateLimit": "trop de tentatives (limite de requêtes)",
   "noProject": "(aucun projet)",
-  "projectShort": "projet {id}",
   "untitled": "(sans titre)",
-
   "donate": "Soutenir",
   "donateTip": "L'extension est gratuite. Si elle vous a fait gagner du temps, vous pouvez soutenir son développement.",
   "language": "Langue de l'interface",
@@ -15,7 +17,6 @@
   "cancel": "Annuler",
   "save": "Enregistrer",
   "loading": "Chargement…",
-
   "presetAria": "Préréglage de filtres",
   "savePresetTip": "Enregistrer les filtres actuels comme préréglage personnel",
   "savePresetAria": "Enregistrer le préréglage",
@@ -27,8 +28,11 @@
   "savePresetTitle": "Enregistrer le préréglage",
   "savePresetText": "Les filtres actuels seront enregistrés sous ce nom.",
   "resetFilters": "Réinitialiser les filtres",
-  "activeN": { "one": "{n} filtre actif", "many": "{n} filtres actifs", "other": "{n} filtres actifs" },
-
+  "activeN": {
+    "one": "{n} filtre actif",
+    "many": "{n} filtres actifs",
+    "other": "{n} filtres actifs"
+  },
   "onlyMatches": "Correspondances uniquement",
   "columns": "Colonnes",
   "columnsTip": "Choisir les colonnes à afficher",
@@ -38,14 +42,12 @@
   "exportTip": "Télécharger les chats sélectionnés au format JSON sans rien supprimer",
   "delete": "Supprimer",
   "deleteN": "Supprimer {n}",
-
   "cat.size": "Taille",
   "cat.time": "Temps",
   "cat.state": "État",
   "cat.text": "Texte",
   "cat.content": "Contenu",
   "cat.where": "Projet et modèle",
-
   "f.human": "Envoyés (mes messages)",
   "f.assistant": "Reçus (réponses de Claude)",
   "f.total": "Total des messages",
@@ -81,7 +83,6 @@
   "f.project": "Projet",
   "f.model": "Modèle",
   "f.sensitive": "Marqué comme sensible",
-
   "range.from": "de",
   "range.to": "à",
   "date.from": "du",
@@ -105,7 +106,6 @@
   "script.arabic": "Arabe",
   "script.other": "autre",
   "filtersNote": "Tous les filtres activés s'appliquent ensemble. Les chats favoris (★) ne sont jamais supprimés. Vous pouvez cocher ou décocher manuellement n'importe quelle ligne du tableau, en plus des filtres.",
-
   "preset.empty": "Vides : Claude n'a jamais répondu",
   "preset.starts": "Démarrages accidentels : un seul message court",
   "preset.oneShot": "Questions ponctuelles : une question, une réponse",
@@ -117,7 +117,6 @@
   "preset.unreadOld": "Réponses non lues de plus d'un mois",
   "preset.oldIdle": "Anciens et inactifs : inchangés depuis six mois",
   "preset.oldShort": "Anciens et courts : inchangés depuis un an, 5 questions au maximum",
-
   "col.name": "Titre",
   "col.human": "Envoyés",
   "col.assistant": "Reçus",
@@ -169,7 +168,6 @@
   "peekAria": "Aperçu du chat",
   "peekTip": "Aperçu : survolez ou cliquez",
   "moreRows": "Affichage des {shown} premiers sur {total}. La suppression s'applique à tous les chats sélectionnés, pas seulement aux chats visibles.",
-
   "renameCol": "Renommer…",
   "renameTitle": "Nom de la colonne",
   "renameText": "Laissez le champ vide pour rétablir le nom par défaut.",
@@ -179,27 +177,31 @@
   "addRight": "Ajouter à droite :",
   "showCol": "Afficher la colonne :",
   "resetCols": "Rétablir les colonnes par défaut",
-
   "openChat": "Ouvrir le chat",
   "noMessages": "Aucun message.",
-  "peekMore": { "one": "…et {n} autre message. Ouvrez le chat pour lire la suite.", "many": "…et {n} autres messages. Ouvrez le chat pour lire la suite.", "other": "…et {n} autres messages. Ouvrez le chat pour lire la suite." },
+  "peekMore": {
+    "one": "…et {n} autre message. Ouvrez le chat pour lire la suite.",
+    "many": "…et {n} autres messages. Ouvrez le chat pour lire la suite.",
+    "other": "…et {n} autres messages. Ouvrez le chat pour lire la suite."
+  },
   "peekFailed": "Impossible de charger le chat : {err}",
-
   "nothingMatched": "Aucun chat ne correspond aux filtres",
   "nothingMatchedHint": "Assouplissez les conditions à gauche ou choisissez un autre préréglage.",
   "pickPreset": "Choisissez un préréglage ou activez un filtre",
   "pickPresetHint": "Les préréglages intégrés et tous les filtres se trouvent à gauche. Tant qu'aucun n'est activé, rien n'est sélectionné pour suppression.",
-
   "stats": "{chats}, {n} favoris",
   "scan": "Analyser",
   "refresh": "Actualiser",
   "refreshTip": "Relire les chats nouveaux et modifiés",
-  "pendingTip": { "one": "{n} chat du site est nouveau ou modifié. Actualisez pour que les filtres en tiennent compte.", "many": "{n} chats du site sont nouveaux ou modifiés. Actualisez pour que les filtres en tiennent compte.", "other": "{n} chats du site sont nouveaux ou modifiés. Actualisez pour que les filtres en tiennent compte." },
+  "pendingTip": {
+    "one": "{n} chat du site est nouveau ou modifié. Actualisez pour que les filtres en tiennent compte.",
+    "many": "{n} chats du site sont nouveaux ou modifiés. Actualisez pour que les filtres en tiennent compte.",
+    "other": "{n} chats du site sont nouveaux ou modifiés. Actualisez pour que les filtres en tiennent compte."
+  },
   "statusPickPreset": "Choisissez un préréglage à gauche pour trouver les chats à supprimer",
   "statusToDelete": "Sélectionnés pour suppression : <b>{chats}</b>",
   "statusMatchedTail": ", {n} correspondent aux filtres",
   "statusMatched": "{n} correspondent aux filtres",
-
   "scanningH": "Lecture des chats…",
   "scanningP": "Chaque chat n'est lu qu'une seule fois. Vous pouvez arrêter et reprendre plus tard ; tout ce qui a déjà été lu est conservé.",
   "startH": "Commencez par collecter les données de vos chats",
@@ -215,7 +217,6 @@
   "readingErrs": ", erreurs : {n}",
   "scanStopped": "Analyse arrêtée à {done} sur {total}. La progression est enregistrée et la prochaine analyse reprendra à partir d'ici.",
   "scanFailed": "Impossible de lire les chats : {err}. Vérifiez que vous êtes connecté à claude.ai et relancez l'analyse.",
-
   "backupProgress": "Téléchargement de la sauvegarde : <b>{done}</b> sur {total}",
   "preparingBackup": "Préparation de la sauvegarde…",
   "backupDone": "Sauvegarde téléchargée : {chats}",
@@ -230,5 +231,18 @@
   "deletingStatus": "Suppression : <b>{done}</b> sur {total}",
   "deletedStatus": "Suppression terminée : <b>{chats}</b>",
   "deletedFail": ", échecs : {n} (détails dans la console)",
-  "deletedReload": ". La barre latérale de claude.ai sera mise à jour après l'actualisation de la page."
+  "deletedReload": ". La barre latérale de claude.ai sera mise à jour après l'actualisation de la page.",
+  "delHidden": {
+    "one": "{n} d’entre eux n’apparaît pas dans le tableau.",
+    "many": "{n} d’entre eux n’apparaissent pas dans le tableau.",
+    "other": "{n} d’entre eux n’apparaissent pas dans le tableau."
+  },
+  "checking": "Vérification…",
+  "nothingLeft": "Rien à supprimer : les chats sélectionnés sont en favoris ou déjà supprimés sur le site.",
+  "deletedSkipped": ", ignorés : {n} (en favoris ou déjà supprimés)",
+  "clearCache": "Effacer les données enregistrées",
+  "clearCacheTitle": "Effacer les données enregistrées ?",
+  "clearCacheText": "Les statistiques et le texte des chats que l’extension conserve dans ce navigateur seront supprimés. Vos chats sur claude.ai ne sont pas modifiés. Les filtres fonctionneront de nouveau après la prochaine analyse.",
+  "clearCacheOk": "Effacer",
+  "cacheCleared": "Données enregistrées effacées. Lancez une analyse pour utiliser à nouveau les filtres."
 }

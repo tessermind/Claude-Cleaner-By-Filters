@@ -175,4 +175,22 @@ console.log('RELOAD: full reads', fullReads, '| button', w2.document.querySelect
   w.document.querySelector('#cc-menu [data-mi="0"]').click();
   console.log('DONATE', $('#cc-donate').textContent, '| menu:', items.join(', '), '| opened:', opened.join(' '));
 }
+{
+  // галочка числового фильтра без значения не должна выбирать все чаты
+  $('#cc-reset')?.click();
+  const on = w.document.querySelector('input[data-f=human][data-p=on]'); on.click(); await sleep(50);
+  console.log('EMPTY RANGE selected:', $('#cc-del').textContent, '| disabled:', $('#cc-del').disabled);
+  // звезда, поставленная после скана, защищает при удалении
+  const victim = chats.find((c) => !c.conv.is_starred);
+  const cb = $(`#cc-list input[data-u="${victim.conv.uuid}"]`) || null;
+  if (!$('#cc-only').checked) {} else { $('#cc-only').click(); await sleep(50); }
+  const box = $(`#cc-list input[data-u="${victim.conv.uuid}"]`); box.checked = true; box.dispatchEvent(new w.Event('change', { bubbles: true }));
+  victim.conv.is_starred = true;
+  const before = deleted.length;
+  $('#cc-del').click(); await answer(); await sleep(600);
+  console.log('STAR AFTER SCAN deleted now:', deleted.length - before, '| status:', $('#cc-status').textContent);
+  // кнопка очистки сохранённых данных
+  $('#cc-clear').click(); await answer(); await sleep(300);
+  console.log('CLEAR rows:', w.document.querySelectorAll('#cc-list tbody tr').length, '| status:', $('#cc-status').textContent, '| empty:', $('#cc-list h2')?.textContent);
+}
 process.exit(0);

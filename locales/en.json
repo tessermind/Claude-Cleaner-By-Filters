@@ -1,12 +1,13 @@
 {
   "ext.description": "Find and bulk-delete junk claude.ai chats with 35 filters by size, content, date and tools. Starred chats are never touched.",
   "ext.action": "Clean up claude.ai chats",
-  "chats": { "one": "{n} chat", "other": "{n} chats" },
+  "chats": {
+    "one": "{n} chat",
+    "other": "{n} chats"
+  },
   "err.rateLimit": "too many retries (rate limit)",
   "noProject": "(no project)",
-  "projectShort": "project {id}",
   "untitled": "(untitled)",
-
   "donate": "Support",
   "donateTip": "The extension is free. If it saved you time, you can support its development.",
   "language": "Interface language",
@@ -15,7 +16,6 @@
   "cancel": "Cancel",
   "save": "Save",
   "loading": "Loading…",
-
   "presetAria": "Filter preset",
   "savePresetTip": "Save the current filters as your own preset",
   "savePresetAria": "Save preset",
@@ -27,8 +27,10 @@
   "savePresetTitle": "Save preset",
   "savePresetText": "The current filters will be saved under this name.",
   "resetFilters": "Reset filters",
-  "activeN": { "one": "{n} filter on", "other": "{n} filters on" },
-
+  "activeN": {
+    "one": "{n} filter on",
+    "other": "{n} filters on"
+  },
   "onlyMatches": "Only matching",
   "columns": "Columns",
   "columnsTip": "Choose which columns to show",
@@ -38,14 +40,12 @@
   "exportTip": "Download the selected chats as JSON without deleting anything",
   "delete": "Delete",
   "deleteN": "Delete {n}",
-
   "cat.size": "Size",
   "cat.time": "Time",
   "cat.state": "State",
   "cat.text": "Text",
   "cat.content": "Content",
   "cat.where": "Project and model",
-
   "f.human": "Outgoing (my messages)",
   "f.assistant": "Incoming (Claude's replies)",
   "f.total": "Messages in total",
@@ -81,7 +81,6 @@
   "f.project": "Project",
   "f.model": "Model",
   "f.sensitive": "Marked as sensitive",
-
   "range.from": "from",
   "range.to": "to",
   "date.from": "from",
@@ -105,7 +104,6 @@
   "script.arabic": "Arabic",
   "script.other": "other",
   "filtersNote": "All enabled filters apply together. Starred chats (★) are never deleted. You can tick or untick any row in the table by hand, on top of the filters.",
-
   "preset.empty": "Empty: Claude never replied",
   "preset.starts": "Accidental starts: one short message",
   "preset.oneShot": "One-off questions: one question, one answer",
@@ -117,7 +115,6 @@
   "preset.unreadOld": "Unread replies older than a month",
   "preset.oldIdle": "Old and inactive: unchanged for six months",
   "preset.oldShort": "Old and short: unchanged for a year, up to 5 questions",
-
   "col.name": "Title",
   "col.human": "Outgoing",
   "col.assistant": "Incoming",
@@ -169,7 +166,6 @@
   "peekAria": "Chat preview",
   "peekTip": "Preview: hover or click",
   "moreRows": "Showing the first {shown} of {total}. Deleting applies to every selected chat, not only the visible ones.",
-
   "renameCol": "Rename…",
   "renameTitle": "Column name",
   "renameText": "Leave the field empty to restore the default name.",
@@ -179,27 +175,29 @@
   "addRight": "Add to the right:",
   "showCol": "Show column:",
   "resetCols": "Restore default columns",
-
   "openChat": "Open chat",
   "noMessages": "No messages.",
-  "peekMore": { "one": "…and {n} more message. Open the chat to read the rest.", "other": "…and {n} more messages. Open the chat to read the rest." },
+  "peekMore": {
+    "one": "…and {n} more message. Open the chat to read the rest.",
+    "other": "…and {n} more messages. Open the chat to read the rest."
+  },
   "peekFailed": "Couldn't load the chat: {err}",
-
   "nothingMatched": "No chats match the filters",
   "nothingMatchedHint": "Loosen the conditions on the left or choose another preset.",
   "pickPreset": "Choose a preset or turn on a filter",
   "pickPresetHint": "Built-in presets and all filters are on the left. Until at least one is on, nothing is selected for deletion.",
-
   "stats": "{chats}, {n} starred",
   "scan": "Scan",
   "refresh": "Refresh",
   "refreshTip": "Re-read new and changed chats",
-  "pendingTip": { "one": "{n} chat on the site is new or changed. Refresh so the filters include it.", "other": "{n} chats on the site are new or changed. Refresh so the filters include them." },
+  "pendingTip": {
+    "one": "{n} chat on the site is new or changed. Refresh so the filters include it.",
+    "other": "{n} chats on the site are new or changed. Refresh so the filters include them."
+  },
   "statusPickPreset": "Choose a preset on the left to find chats to delete",
   "statusToDelete": "Selected for deletion: <b>{chats}</b>",
   "statusMatchedTail": ", {n} matched the filters",
   "statusMatched": "{n} matched the filters",
-
   "scanningH": "Reading chats…",
   "scanningP": "Each chat is read only once. You can stop and continue later; everything read so far is kept.",
   "startH": "First, collect data about your chats",
@@ -215,7 +213,6 @@
   "readingErrs": ", errors: {n}",
   "scanStopped": "Scan stopped at {done} of {total}. Progress is saved, and the next scan continues from here.",
   "scanFailed": "Couldn't read chats: {err}. Make sure you're signed in to claude.ai and run the scan again.",
-
   "backupProgress": "Downloading backup: <b>{done}</b> of {total}",
   "preparingBackup": "Preparing backup…",
   "backupDone": "Backup downloaded: {chats}",
@@ -230,5 +227,17 @@
   "deletingStatus": "Deleting: <b>{done}</b> of {total}",
   "deletedStatus": "Deleted <b>{chats}</b>",
   "deletedFail": ", failed: {n} (details in the console)",
-  "deletedReload": ". The claude.ai sidebar updates after you reload the page."
+  "deletedReload": ". The claude.ai sidebar updates after you reload the page.",
+  "delHidden": {
+    "one": "{n} of them isn't shown in the table.",
+    "other": "{n} of them aren't shown in the table."
+  },
+  "checking": "Checking…",
+  "nothingLeft": "Nothing to delete: the selected chats were starred or already deleted on the site.",
+  "deletedSkipped": ", skipped {n} (starred or already gone)",
+  "clearCache": "Clear saved data",
+  "clearCacheTitle": "Clear saved data?",
+  "clearCacheText": "This removes the statistics and chat text the extension keeps in this browser. Your chats on claude.ai are not touched. Filters will work again after the next scan.",
+  "clearCacheOk": "Clear",
+  "cacheCleared": "Saved data cleared. Run a scan to use the filters again."
 }

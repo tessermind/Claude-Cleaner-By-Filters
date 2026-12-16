@@ -1,12 +1,12 @@
 {
   "ext.description": "使用 35 个筛选条件，按大小、内容、日期和工具查找并批量删除 claude.ai 上的无用聊天。已加星标的聊天不会被删除。",
   "ext.action": "清理 claude.ai 聊天",
-  "chats": { "other": "{n} 个聊天" },
+  "chats": {
+    "other": "{n} 个聊天"
+  },
   "err.rateLimit": "重试次数过多（请求频率限制）",
   "noProject": "（无项目）",
-  "projectShort": "项目 {id}",
   "untitled": "（无标题）",
-
   "donate": "支持",
   "donateTip": "此扩展程序免费。如果它为你节省了时间，你可以支持它的开发。",
   "language": "界面语言",
@@ -15,7 +15,6 @@
   "cancel": "取消",
   "save": "保存",
   "loading": "正在加载…",
-
   "presetAria": "筛选预设",
   "savePresetTip": "将当前筛选条件保存为自己的预设",
   "savePresetAria": "保存预设",
@@ -27,8 +26,9 @@
   "savePresetTitle": "保存预设",
   "savePresetText": "当前筛选条件将以此名称保存。",
   "resetFilters": "重置筛选条件",
-  "activeN": { "other": "已启用 {n} 个筛选条件" },
-
+  "activeN": {
+    "other": "已启用 {n} 个筛选条件"
+  },
   "onlyMatches": "仅显示匹配项",
   "columns": "列",
   "columnsTip": "选择要显示的列",
@@ -38,14 +38,12 @@
   "exportTip": "将所选聊天下载为 JSON，不删除任何内容",
   "delete": "删除",
   "deleteN": "删除 {n} 个",
-
   "cat.size": "大小",
   "cat.time": "时间",
   "cat.state": "状态",
   "cat.text": "文本",
   "cat.content": "内容",
   "cat.where": "项目和模型",
-
   "f.human": "发出（我的消息）",
   "f.assistant": "收到（Claude 的回复）",
   "f.total": "消息总数",
@@ -81,7 +79,6 @@
   "f.project": "项目",
   "f.model": "模型",
   "f.sensitive": "已标记为敏感",
-
   "range.from": "最小",
   "range.to": "最大",
   "date.from": "从",
@@ -105,7 +102,6 @@
   "script.arabic": "阿拉伯字母",
   "script.other": "其他",
   "filtersNote": "所有已启用的筛选条件同时生效。已加星标的聊天（★）永远不会被删除。除筛选条件外，你还可以手动勾选或取消勾选表格中的任意行。",
-
   "preset.empty": "空聊天：Claude 从未回复",
   "preset.starts": "误开的聊天：只有一条短消息",
   "preset.oneShot": "一次性问题：一问一答",
@@ -117,7 +113,6 @@
   "preset.unreadOld": "超过一个月的未读回复",
   "preset.oldIdle": "旧的非活跃聊天：半年未更改",
   "preset.oldShort": "旧的简短聊天：一年未更改，最多 5 个问题",
-
   "col.name": "标题",
   "col.human": "发出",
   "col.assistant": "收到",
@@ -169,7 +164,6 @@
   "peekAria": "聊天预览",
   "peekTip": "预览：悬停或点击",
   "moreRows": "显示前 {shown} 个，共 {total} 个。删除操作适用于所有选中的聊天，而不仅是可见的聊天。",
-
   "renameCol": "重命名…",
   "renameTitle": "列名",
   "renameText": "留空即可恢复默认名称。",
@@ -179,27 +173,27 @@
   "addRight": "在右侧添加：",
   "showCol": "显示列：",
   "resetCols": "恢复默认列",
-
   "openChat": "打开聊天",
   "noMessages": "没有消息。",
-  "peekMore": { "other": "…还有 {n} 条消息。打开聊天可查看其余内容。" },
+  "peekMore": {
+    "other": "…还有 {n} 条消息。打开聊天可查看其余内容。"
+  },
   "peekFailed": "无法加载聊天：{err}",
-
   "nothingMatched": "没有与筛选条件匹配的聊天",
   "nothingMatchedHint": "请放宽左侧的条件或选择其他预设。",
   "pickPreset": "选择预设或启用筛选条件",
   "pickPresetHint": "内置预设和所有筛选条件都在左侧。在至少启用一项之前，不会选中任何要删除的内容。",
-
   "stats": "{chats}，{n} 个已加星标",
   "scan": "扫描",
   "refresh": "刷新",
   "refreshTip": "重新读取新增和更改的聊天",
-  "pendingTip": { "other": "网站上有 {n} 个新增或更改的聊天。刷新后筛选条件才会包含它们。" },
+  "pendingTip": {
+    "other": "网站上有 {n} 个新增或更改的聊天。刷新后筛选条件才会包含它们。"
+  },
   "statusPickPreset": "在左侧选择预设以查找要删除的聊天",
   "statusToDelete": "已选择删除：<b>{chats}</b>",
   "statusMatchedTail": "，{n} 个与筛选条件匹配",
   "statusMatched": "{n} 个与筛选条件匹配",
-
   "scanningH": "正在读取聊天…",
   "scanningP": "每个聊天只读取一次。你可以停止并稍后继续，已读取的内容会保留。",
   "startH": "首先，收集聊天数据",
@@ -215,7 +209,6 @@
   "readingErrs": "，错误：{n}",
   "scanStopped": "扫描已在 {done} / {total} 处停止。进度已保存，下次扫描将从此处继续。",
   "scanFailed": "无法读取聊天：{err}。请确认你已登录 claude.ai，然后重新扫描。",
-
   "backupProgress": "正在下载备份：<b>{done}</b> / {total}",
   "preparingBackup": "正在准备备份…",
   "backupDone": "备份已下载：{chats}",
@@ -230,5 +223,16 @@
   "deletingStatus": "正在删除：<b>{done}</b> / {total}",
   "deletedStatus": "已删除 <b>{chats}</b>",
   "deletedFail": "，失败：{n} 个（详情请查看控制台）",
-  "deletedReload": "。重新加载页面后，claude.ai 侧边栏才会更新。"
+  "deletedReload": "。重新加载页面后，claude.ai 侧边栏才会更新。",
+  "delHidden": {
+    "other": "其中 {n} 个未在表格中显示。"
+  },
+  "checking": "正在检查…",
+  "nothingLeft": "没有可删除的内容：所选聊天已加星标，或已在网站上删除。",
+  "deletedSkipped": "，已跳过 {n} 个（已加星标或已删除）",
+  "clearCache": "清除已保存的数据",
+  "clearCacheTitle": "清除已保存的数据？",
+  "clearCacheText": "将删除扩展程序保存在此浏览器中的统计信息和聊天文本。claude.ai 上的聊天不受影响。下次扫描后筛选器即可再次使用。",
+  "clearCacheOk": "清除",
+  "cacheCleared": "已清除保存的数据。请运行扫描以重新使用筛选器。"
 }

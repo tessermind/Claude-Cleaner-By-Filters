@@ -1,12 +1,14 @@
 {
   "ext.description": "Encontre e exclua em massa chats inúteis do claude.ai com 35 filtros: tamanho, conteúdo, data e ferramentas. Não mexe nos favoritos.",
   "ext.action": "Limpar chats do claude.ai",
-  "chats": { "one": "{n} chat", "many": "{n} chats", "other": "{n} chats" },
+  "chats": {
+    "one": "{n} chat",
+    "many": "{n} chats",
+    "other": "{n} chats"
+  },
   "err.rateLimit": "tentativas demais (limite de solicitações)",
   "noProject": "(sem projeto)",
-  "projectShort": "projeto {id}",
   "untitled": "(sem título)",
-
   "donate": "Apoiar",
   "donateTip": "A extensão é gratuita. Se ela economizou seu tempo, você pode apoiar o desenvolvimento.",
   "language": "Idioma da interface",
@@ -15,7 +17,6 @@
   "cancel": "Cancelar",
   "save": "Salvar",
   "loading": "Carregando…",
-
   "presetAria": "Predefinição de filtros",
   "savePresetTip": "Salvar os filtros atuais como uma predefinição sua",
   "savePresetAria": "Salvar predefinição",
@@ -27,8 +28,11 @@
   "savePresetTitle": "Salvar predefinição",
   "savePresetText": "Os filtros atuais serão salvos com este nome.",
   "resetFilters": "Redefinir filtros",
-  "activeN": { "one": "{n} filtro ativo", "many": "{n} filtros ativos", "other": "{n} filtros ativos" },
-
+  "activeN": {
+    "one": "{n} filtro ativo",
+    "many": "{n} filtros ativos",
+    "other": "{n} filtros ativos"
+  },
   "onlyMatches": "Só correspondentes",
   "columns": "Colunas",
   "columnsTip": "Escolha quais colunas mostrar",
@@ -38,14 +42,12 @@
   "exportTip": "Baixa os chats selecionados como JSON sem excluir nada",
   "delete": "Excluir",
   "deleteN": "Excluir {n}",
-
   "cat.size": "Tamanho",
   "cat.time": "Tempo",
   "cat.state": "Estado",
   "cat.text": "Texto",
   "cat.content": "Conteúdo",
   "cat.where": "Projeto e modelo",
-
   "f.human": "Enviadas (minhas mensagens)",
   "f.assistant": "Recebidas (respostas do Claude)",
   "f.total": "Total de mensagens",
@@ -81,7 +83,6 @@
   "f.project": "Projeto",
   "f.model": "Modelo",
   "f.sensitive": "Marcado como sensível",
-
   "range.from": "de",
   "range.to": "a",
   "date.from": "de",
@@ -105,7 +106,6 @@
   "script.arabic": "Árabe",
   "script.other": "outra",
   "filtersNote": "Todos os filtros ativos se aplicam juntos. Chats favoritos (★) nunca são excluídos. Você pode marcar ou desmarcar qualquer linha da tabela manualmente, além dos filtros.",
-
   "preset.empty": "Vazios: o Claude nunca respondeu",
   "preset.starts": "Inícios acidentais: uma mensagem curta",
   "preset.oneShot": "Perguntas avulsas: uma pergunta, uma resposta",
@@ -117,7 +117,6 @@
   "preset.unreadOld": "Respostas não lidas com mais de um mês",
   "preset.oldIdle": "Antigos e inativos: sem alterações há seis meses",
   "preset.oldShort": "Antigos e curtos: sem alterações há um ano, até 5 perguntas",
-
   "col.name": "Título",
   "col.human": "Enviadas",
   "col.assistant": "Recebidas",
@@ -169,7 +168,6 @@
   "peekAria": "Prévia do chat",
   "peekTip": "Prévia: passe o cursor ou clique",
   "moreRows": "Mostrando os primeiros {shown} de {total}. A exclusão vale para todos os chats selecionados, não só os visíveis.",
-
   "renameCol": "Renomear…",
   "renameTitle": "Nome da coluna",
   "renameText": "Deixe o campo vazio para restaurar o nome padrão.",
@@ -179,27 +177,31 @@
   "addRight": "Adicionar à direita:",
   "showCol": "Mostrar coluna:",
   "resetCols": "Restaurar colunas padrão",
-
   "openChat": "Abrir chat",
   "noMessages": "Nenhuma mensagem.",
-  "peekMore": { "one": "…e mais {n} mensagem. Abra o chat para ler o restante.", "many": "…e mais {n} mensagens. Abra o chat para ler o restante.", "other": "…e mais {n} mensagens. Abra o chat para ler o restante." },
+  "peekMore": {
+    "one": "…e mais {n} mensagem. Abra o chat para ler o restante.",
+    "many": "…e mais {n} mensagens. Abra o chat para ler o restante.",
+    "other": "…e mais {n} mensagens. Abra o chat para ler o restante."
+  },
   "peekFailed": "Não foi possível carregar o chat: {err}",
-
   "nothingMatched": "Nenhum chat corresponde aos filtros",
   "nothingMatchedHint": "Afrouxe as condições à esquerda ou escolha outra predefinição.",
   "pickPreset": "Escolha uma predefinição ou ative um filtro",
   "pickPresetHint": "As predefinições integradas e todos os filtros ficam à esquerda. Enquanto nenhum estiver ativo, nada é selecionado para exclusão.",
-
   "stats": "{chats}, {n} favoritos",
   "scan": "Verificar",
   "refresh": "Atualizar",
   "refreshTip": "Ler de novo os chats novos e alterados",
-  "pendingTip": { "one": "{n} chat no site é novo ou foi alterado. Atualize para que os filtros o incluam.", "many": "{n} chats no site são novos ou foram alterados. Atualize para que os filtros os incluam.", "other": "{n} chats no site são novos ou foram alterados. Atualize para que os filtros os incluam." },
+  "pendingTip": {
+    "one": "{n} chat no site é novo ou foi alterado. Atualize para que os filtros o incluam.",
+    "many": "{n} chats no site são novos ou foram alterados. Atualize para que os filtros os incluam.",
+    "other": "{n} chats no site são novos ou foram alterados. Atualize para que os filtros os incluam."
+  },
   "statusPickPreset": "Escolha uma predefinição à esquerda para encontrar chats para excluir",
   "statusToDelete": "Selecionados para exclusão: <b>{chats}</b>",
   "statusMatchedTail": ", {n} correspondem aos filtros",
   "statusMatched": "{n} correspondem aos filtros",
-
   "scanningH": "Lendo chats…",
   "scanningP": "Cada chat é lido só uma vez. Você pode parar e continuar depois; tudo o que já foi lido fica salvo.",
   "startH": "Primeiro, colete dados sobre seus chats",
@@ -215,7 +217,6 @@
   "readingErrs": ", erros: {n}",
   "scanStopped": "Verificação parada em {done} de {total}. O progresso foi salvo, e a próxima verificação continua daqui.",
   "scanFailed": "Não foi possível ler os chats: {err}. Verifique se você está conectado ao claude.ai e faça a verificação de novo.",
-
   "backupProgress": "Baixando backup: <b>{done}</b> de {total}",
   "preparingBackup": "Preparando backup…",
   "backupDone": "Backup baixado: {chats}",
@@ -230,5 +231,18 @@
   "deletingStatus": "Excluindo: <b>{done}</b> de {total}",
   "deletedStatus": "Excluídos <b>{chats}</b>",
   "deletedFail": ", com falha: {n} (detalhes no console)",
-  "deletedReload": ". A barra lateral do claude.ai é atualizada quando você recarrega a página."
+  "deletedReload": ". A barra lateral do claude.ai é atualizada quando você recarrega a página.",
+  "delHidden": {
+    "one": "{n} deles não aparece na tabela.",
+    "many": "{n} deles não aparecem na tabela.",
+    "other": "{n} deles não aparecem na tabela."
+  },
+  "checking": "Verificando…",
+  "nothingLeft": "Nada para excluir: os chats selecionados estão com estrela ou já foram excluídos no site.",
+  "deletedSkipped": ", ignorados: {n} (com estrela ou já excluídos)",
+  "clearCache": "Apagar dados salvos",
+  "clearCacheTitle": "Apagar os dados salvos?",
+  "clearCacheText": "Isso remove as estatísticas e o texto dos chats que a extensão guarda neste navegador. Seus chats no claude.ai não são afetados. Os filtros voltam a funcionar após a próxima verificação.",
+  "clearCacheOk": "Apagar",
+  "cacheCleared": "Dados salvos apagados. Faça uma verificação para usar os filtros de novo."
 }

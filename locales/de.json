@@ -1,12 +1,13 @@
 {
   "ext.description": "Überflüssige claude.ai-Chats mit 35 Filtern nach Größe, Inhalt, Datum und Tools finden und gesammelt löschen. Favoriten bleiben.",
   "ext.action": "claude.ai-Chats aufräumen",
-  "chats": { "one": "{n} Chat", "other": "{n} Chats" },
+  "chats": {
+    "one": "{n} Chat",
+    "other": "{n} Chats"
+  },
   "err.rateLimit": "zu viele Wiederholungen (Ratenlimit)",
   "noProject": "(kein Projekt)",
-  "projectShort": "Projekt {id}",
   "untitled": "(ohne Titel)",
-
   "donate": "Unterstützen",
   "donateTip": "Die Erweiterung ist kostenlos. Wenn sie Ihnen Zeit gespart hat, können Sie die Entwicklung unterstützen.",
   "language": "Sprache der Oberfläche",
@@ -15,7 +16,6 @@
   "cancel": "Abbrechen",
   "save": "Speichern",
   "loading": "Wird geladen…",
-
   "presetAria": "Filtervorlage",
   "savePresetTip": "Aktuelle Filter als eigene Vorlage speichern",
   "savePresetAria": "Vorlage speichern",
@@ -27,8 +27,10 @@
   "savePresetTitle": "Vorlage speichern",
   "savePresetText": "Die aktuellen Filter werden unter diesem Namen gespeichert.",
   "resetFilters": "Filter zurücksetzen",
-  "activeN": { "one": "{n} Filter aktiv", "other": "{n} Filter aktiv" },
-
+  "activeN": {
+    "one": "{n} Filter aktiv",
+    "other": "{n} Filter aktiv"
+  },
   "onlyMatches": "Nur Treffer",
   "columns": "Spalten",
   "columnsTip": "Angezeigte Spalten auswählen",
@@ -38,14 +40,12 @@
   "exportTip": "Ausgewählte Chats als JSON herunterladen, ohne etwas zu löschen",
   "delete": "Löschen",
   "deleteN": "{n} löschen",
-
   "cat.size": "Umfang",
   "cat.time": "Zeit",
   "cat.state": "Status",
   "cat.text": "Text",
   "cat.content": "Inhalt",
   "cat.where": "Projekt und Modell",
-
   "f.human": "Ausgehend (meine Nachrichten)",
   "f.assistant": "Eingehend (Antworten von Claude)",
   "f.total": "Nachrichten insgesamt",
@@ -81,7 +81,6 @@
   "f.project": "Projekt",
   "f.model": "Modell",
   "f.sensitive": "Als vertraulich markiert",
-
   "range.from": "von",
   "range.to": "bis",
   "date.from": "von",
@@ -105,7 +104,6 @@
   "script.arabic": "Arabisch",
   "script.other": "andere",
   "filtersNote": "Alle aktiven Filter gelten gemeinsam. Favoriten (★) werden nie gelöscht. Jede Zeile der Tabelle lässt sich zusätzlich zu den Filtern von Hand an- oder abwählen.",
-
   "preset.empty": "Leer: Claude hat nie geantwortet",
   "preset.starts": "Versehentlich gestartet: eine kurze Nachricht",
   "preset.oneShot": "Einzelfragen: eine Frage, eine Antwort",
@@ -117,7 +115,6 @@
   "preset.unreadOld": "Ungelesene Antworten, älter als ein Monat",
   "preset.oldIdle": "Alt und inaktiv: seit einem halben Jahr unverändert",
   "preset.oldShort": "Alt und kurz: seit einem Jahr unverändert, bis zu 5 Fragen",
-
   "col.name": "Titel",
   "col.human": "Ausg.",
   "col.assistant": "Eing.",
@@ -169,7 +166,6 @@
   "peekAria": "Chatvorschau",
   "peekTip": "Vorschau: Mauszeiger darauf bewegen oder klicken",
   "moreRows": "Die ersten {shown} von {total} werden angezeigt. Gelöscht werden alle ausgewählten Chats, nicht nur die sichtbaren.",
-
   "renameCol": "Umbenennen…",
   "renameTitle": "Spaltenname",
   "renameText": "Feld leer lassen, um den Standardnamen wiederherzustellen.",
@@ -179,27 +175,29 @@
   "addRight": "Rechts hinzufügen:",
   "showCol": "Spalte anzeigen:",
   "resetCols": "Standardspalten wiederherstellen",
-
   "openChat": "Chat öffnen",
   "noMessages": "Keine Nachrichten.",
-  "peekMore": { "one": "…und {n} weitere Nachricht. Den Rest im Chat lesen.", "other": "…und {n} weitere Nachrichten. Den Rest im Chat lesen." },
+  "peekMore": {
+    "one": "…und {n} weitere Nachricht. Den Rest im Chat lesen.",
+    "other": "…und {n} weitere Nachrichten. Den Rest im Chat lesen."
+  },
   "peekFailed": "Chat konnte nicht geladen werden: {err}",
-
   "nothingMatched": "Keine Chats entsprechen den Filtern",
   "nothingMatchedHint": "Bedingungen links lockern oder eine andere Vorlage auswählen.",
   "pickPreset": "Vorlage auswählen oder Filter aktivieren",
   "pickPresetHint": "Integrierte Vorlagen und alle Filter befinden sich links. Solange keiner aktiv ist, wird nichts zum Löschen ausgewählt.",
-
   "stats": "{chats}, {n} Favoriten",
   "scan": "Scannen",
   "refresh": "Aktualisieren",
   "refreshTip": "Neue und geänderte Chats erneut lesen",
-  "pendingTip": { "one": "{n} Chat auf der Website ist neu oder geändert. Aktualisieren, damit die Filter ihn berücksichtigen.", "other": "{n} Chats auf der Website sind neu oder geändert. Aktualisieren, damit die Filter sie berücksichtigen." },
+  "pendingTip": {
+    "one": "{n} Chat auf der Website ist neu oder geändert. Aktualisieren, damit die Filter ihn berücksichtigen.",
+    "other": "{n} Chats auf der Website sind neu oder geändert. Aktualisieren, damit die Filter sie berücksichtigen."
+  },
   "statusPickPreset": "Links eine Vorlage auswählen, um Chats zum Löschen zu finden",
   "statusToDelete": "Zum Löschen ausgewählt: <b>{chats}</b>",
   "statusMatchedTail": ", {n} entsprechen den Filtern",
   "statusMatched": "{n} entsprechen den Filtern",
-
   "scanningH": "Chats werden gelesen…",
   "scanningP": "Jeder Chat wird nur einmal gelesen. Der Scan lässt sich anhalten und später fortsetzen; alles bereits Gelesene bleibt erhalten.",
   "startH": "Zuerst Daten zu den Chats sammeln",
@@ -215,7 +213,6 @@
   "readingErrs": ", Fehler: {n}",
   "scanStopped": "Scan bei {done} von {total} angehalten. Der Fortschritt ist gespeichert, der nächste Scan setzt hier fort.",
   "scanFailed": "Chats konnten nicht gelesen werden: {err}. Prüfen, ob Sie bei claude.ai angemeldet sind, und den Scan erneut starten.",
-
   "backupProgress": "Sicherung wird heruntergeladen: <b>{done}</b> von {total}",
   "preparingBackup": "Sicherung wird vorbereitet…",
   "backupDone": "Sicherung heruntergeladen: {chats}",
@@ -230,5 +227,17 @@
   "deletingStatus": "Wird gelöscht: <b>{done}</b> von {total}",
   "deletedStatus": "<b>{chats}</b> gelöscht",
   "deletedFail": ", fehlgeschlagen: {n} (Details in der Konsole)",
-  "deletedReload": ". Die Seitenleiste von claude.ai wird nach dem Neuladen der Seite aktualisiert."
+  "deletedReload": ". Die Seitenleiste von claude.ai wird nach dem Neuladen der Seite aktualisiert.",
+  "delHidden": {
+    "one": "{n} davon wird in der Tabelle nicht angezeigt.",
+    "other": "{n} davon werden in der Tabelle nicht angezeigt."
+  },
+  "checking": "Wird geprüft…",
+  "nothingLeft": "Nichts zu löschen: Die ausgewählten Chats sind Favoriten oder wurden auf der Website bereits gelöscht.",
+  "deletedSkipped": ", übersprungen: {n} (Favoriten oder bereits gelöscht)",
+  "clearCache": "Gespeicherte Daten löschen",
+  "clearCacheTitle": "Gespeicherte Daten löschen?",
+  "clearCacheText": "Die Statistiken und Chattexte, die die Erweiterung in diesem Browser speichert, werden entfernt. Ihre Chats auf claude.ai bleiben unverändert. Die Filter funktionieren nach dem nächsten Scan wieder.",
+  "clearCacheOk": "Löschen",
+  "cacheCleared": "Gespeicherte Daten gelöscht. Starten Sie einen Scan, um die Filter wieder zu nutzen."
 }

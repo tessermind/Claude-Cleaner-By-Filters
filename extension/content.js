@@ -316,7 +316,7 @@
 
   function makeRow(conv, st, projNames) {
     const pid = conv.project_uuid || (conv.project && (conv.project.uuid || (typeof conv.project === 'string' ? conv.project : null)));
-    const pname = pid ? (conv.project?.name || projNames[pid] || t('projectShort', { id: pid.slice(0, 6) })) : NO_PROJECT;
+    const pname = pid ? (conv.project?.name || projNames[pid] || `project ${pid.slice(0, 6)}`) : NO_PROJECT;
     return {
       ...st,
       uuid: conv.uuid, name: conv.name || '', summary: (conv.summary || '').toLowerCase(),
@@ -339,19 +339,38 @@
   function hayFor(r, where) {
     return where.map((w) => ({ title: r.name.toLowerCase(), summary: r.summary, first: r.first.toLowerCase(), mine: r.humanText, all: r.allText, files: r.fileNames }[w] || '')).join('\n');
   }
-  function wordsMatch(r, cfg) {
+  // protect = true для «Не содержит»: при сомнении считаем, что слово есть, и чат не выбираем.
+  // Сомнение — неверная регулярка или текст, обрезанный при сохранении (40k/80k символов).
+  function wordsMatch(r, cfg, protect = false) {
     const words = wordList(cfg.words, cfg.regex);
     if (!words.length) return null;
     const hay = hayFor(r, cfg.where);
-    const test = (w) => { if (cfg.regex) { try { return new RegExp(w, 'im').test(hay); } catch { return false; } } return hay.includes(w); };
+    const cut = (cfg.where.includes('mine') && r.humanText.length >= 40000) || (cfg.where.includes('all') && r.allText.length >= 80000);
+    const test = (w) => {
+      let hit;
+      if (cfg.regex) { try { hit = new RegExp(w, 'im').test(hay); } catch { return protect; } } else hit = hay.includes(w);
+      return hit || (protect && cut);
+    };
     return cfg.all ? words.every(test) : words.some(test);
   }
 
+  // Галочка без значения (пустые «от/до», нет слов, ничего не выбрано) ничего не ограничивает
+  // и не должна считаться фильтром: иначе одна такая галочка выбирала бы все чаты.
+  function constrains(d) {
+    const c = state.f[d.id];
+    if (!c || !c.on) return false;
+    if (d.type === 'range') return c.min !== '' || c.max !== '';
+    if (d.type === 'date') return !!(c.from || c.to);
+    if (d.type === 'words') return wordList(c.words, c.regex).length > 0;
+    if (d.type === 'multi') return c.sel.length > 0;
+    return true;
+  }
   function activeCount() { return ALL_FILTERS.filter((d) => state.f[d.id] && state.f[d.id].on).length; }
+  function effectiveCount() { return ALL_FILTERS.filter(constrains).length; }
 
   function matches(r) {
     if (r.starred) return false;
-    if (!activeCount()) return false;   // без фильтров не выбираем ничего: «всё» удаляется только руками
+    if (!effectiveCount()) return false;   // без фильтров не выбираем ничего: «всё» удаляется только руками
     for (const d of ALL_FILTERS) {
       const c = state.f[d.id];
       if (!c || !c.on) continue;
@@ -368,7 +387,7 @@
         if (c.val === 'with' && !has) return false;
         if (c.val === 'without' && has) return false;
       } else if (d.type === 'words') {
-        const m = wordsMatch(r, c);
+        const m = wordsMatch(r, c, d.mode === 'exclude');
         if (m === null) continue;
         if (d.mode === 'include' && !m) return false;
         if (d.mode === 'exclude' && m) return false;
@@ -478,6 +497,7 @@
   .cc-chips input{position:absolute;opacity:0;pointer-events:none}
   .cc-chips label:has(input:focus-visible){outline:2px solid var(--focus);outline-offset:1px}
   .cc-hint{color:var(--faint);font-size:12px}
+  #cc-root #cc-clear{margin:8px 0 4px;height:28px;padding:0 8px;font-size:12px;color:var(--muted)}
   .cc-note{color:var(--faint);font-size:12px;padding:10px 8px 0;text-wrap:pretty}
 
   /* таблица */
@@ -665,7 +685,7 @@
           }
           return `<div class="cc-f ${c.on ? 'on' : ''}"><label class="t"><input type="checkbox" data-f="${d.id}" data-p="on" ${c.on ? 'checked' : ''}>${esc(t('f.' + d.id))}</label><div class="ctl">${ctl}</div></div>`;
         }).join('')}</details>`;
-    }).join('') + `<p class="cc-note">${esc(t('filtersNote'))}</p>`;
+    }).join('') + `<p class="cc-note">${esc(t('filtersNote'))}</p><button id="cc-clear" class="ghost">${esc(t('clearCache'))}</button>`;
   }
 
   function onFilterInput(e) {
@@ -685,6 +705,16 @@
     renderTable();
   }
   $('#cc-filters').addEventListener('input', onFilterInput);
+  $('#cc-filters').addEventListener('click', async (e) => {
+    if (e.target.id !== 'cc-clear' || state.scanning || state.deleting) return;
+    if (!(await dialog({ title: t('clearCacheTitle'), text: t('clearCacheText'), ok: t('clearCacheOk'), danger: true }))) return;
+    try { state.db?.close(); } catch {}
+    state.db = null;
+    await new Promise((r) => { const q = indexedDB.deleteDatabase('claudeCleaner'); q.onsuccess = q.onerror = q.onblocked = () => r(); });
+    state.rows = []; state.cached = 0; state.pending = 0; peekCache.clear(); closePeek();
+    state.manualOn.clear(); state.manualOff.clear();
+    renderFilters(); renderTable(); status(esc(t('cacheCleared')));
+  });
 
   function renderPresets() {
     const own = loadJSON(LS_PRESETS) || {};
@@ -722,7 +752,7 @@
   const yes = (k) => (r) => (r[k] ? '✓' : '');
   const COL_DEFS = {
     name:       { w: 380, text: true, sort: (r) => r.name.toLowerCase(),
-                  html: (r) => `${r.starred ? `<span class="star" title="${esc(t('starTip'))}">★</span> ` : ''}${r.projectName !== NO_PROJECT ? `<span title="${esc(r.projectName)}">📁</span> ` : ''}<button class="cc-eye" data-peek="${r.uuid}" aria-label="${esc(t('peekAria'))}" title="${esc(t('peekTip'))}">${EYE}</button><a href="/chat/${r.uuid}" target="_blank">${esc(r.name || t('untitled'))}</a><div class="first">${esc(r.first)}</div>` },
+                  html: (r) => `${r.starred ? `<span class="star" title="${esc(t('starTip'))}">★</span> ` : ''}${r.projectName !== NO_PROJECT ? `<span title="${esc(r.projectName)}">📁</span> ` : ''}<button class="cc-eye" data-peek="${esc(r.uuid)}" aria-label="${esc(t('peekAria'))}" title="${esc(t('peekTip'))}">${EYE}</button><a href="/chat/${esc(r.uuid)}" target="_blank">${esc(r.name || t('untitled'))}</a><div class="first">${esc(r.first)}</div>` },
     human:      { w: 95, v: num('human', false) },
     assistant:  { w: 90, v: num('assistant', false) },
     total:      { w: 60, v: num('total', false) },
@@ -758,7 +788,7 @@
     .map((key) => ({ key, w: COL_DEFS[key].w }));
   // сохранённый набор: [{key, w, label?}] — label задаёт пользователь
   const defaultCols = () => DEFAULT_COLS.map((c) => ({ ...c }));
-  state.cols = (loadJSON(LS_COLS) || defaultCols()).filter((c) => COL_DEFS[c.key]);
+  state.cols = (loadJSON(LS_COLS) || defaultCols()).filter((c) => c && Object.hasOwn(COL_DEFS, c.key) && Number.isFinite(c.w));
   if (!state.cols.length) state.cols = defaultCols();
   const saveCols = () => saveJSON(LS_COLS, state.cols);
   const defLabel = (k) => t('col.' + k);
@@ -781,9 +811,10 @@
     const k = state.sortKey, dir = state.sortDir;
     rows.sort((a, b) => { const x = sortVal(a, k), y = sortVal(b, k); return (x > y ? 1 : x < y ? -1 : 0) * dir; });
     const shown = rows.slice(0, MAX_ROWS);
+    state.shown = new Set(shown.map((r) => r.uuid));
     if (!state.rows.length) { $('#cc-list').innerHTML = emptyState(); updateCount(0); return; }
     if (!rows.length) {
-      const a = activeCount();
+      const a = effectiveCount();
       $('#cc-list').innerHTML = `<div class="cc-empty"><div><h2>${esc(t(a ? 'nothingMatched' : 'pickPreset'))}</h2>
         <p>${esc(t(a ? 'nothingMatchedHint' : 'pickPresetHint'))}</p></div></div>`;
       updateCount(matched.size); return;
@@ -795,7 +826,7 @@
       ${shown.map((r) => {
         const sel = state.selected.has(r.uuid);
         return `<tr class="${r.starred ? 'prot' : ''} ${sel ? 'sel' : ''}">
-          <td><input type="checkbox" data-u="${r.uuid}" ${sel ? 'checked' : ''} ${r.starred ? 'disabled' : ''}></td>
+          <td><input type="checkbox" data-u="${esc(r.uuid)}" ${sel ? 'checked' : ''} ${r.starred ? 'disabled' : ''}></td>
           ${state.cols.map((c) => {
             const d = COL_DEFS[c.key];
             if (d.html) return `<td>${d.html(r)}</td>`;
@@ -842,7 +873,7 @@
       const meta = [files.length ? `📎 ${files.join(', ')}` : '', tools.length ? `🔧 ${[...new Set(tools)].join(', ')}` : ''].filter(Boolean).join('  ');
       return `<div class="m ${human ? 'h' : 'a'}">${t ? renderText(t, human ? 1500 : 1200) : ''}${meta ? `<div class="meta">${esc(meta)}</div>` : ''}</div>`;
     }).join('') + (msgs.length > MAX ? `<div class="meta">${esc(t('peekMore', { n: msgs.length - MAX }))}</div>` : '');
-    return `<header><b>${esc(r.name || t('untitled'))}</b><span>${(r.updated_at || '').slice(0, 10)}</span><a href="/chat/${r.uuid}" target="_blank">${esc(t('openChat'))}</a></header>
+    return `<header><b>${esc(r.name || t('untitled'))}</b><span>${esc((r.updated_at || '').slice(0, 10))}</span><a href="/chat/${esc(r.uuid)}" target="_blank">${esc(t('openChat'))}</a></header>
       <div class="body">${body || `<div class="meta">${esc(t('noMessages'))}</div>`}</div>`;
   }
   function placePeek(box, anchor) {
@@ -988,7 +1019,7 @@
     const n = state.selected.size, total = state.rows.length;
     const del = $('#cc-del'), scan = $('#cc-scan');
     if (state.deleting) return;
-    del.disabled = n === 0;
+    del.disabled = n === 0 || !!state.scanning;
     del.textContent = n ? t('deleteN', { n }) : t('delete');
     $('#cc-export').disabled = n === 0;
     const starred = state.rows.filter((r) => r.starred).length;
@@ -999,7 +1030,7 @@
     scan.innerHTML = !total ? esc(t('scan')) : state.pending ? `${esc(t('refresh'))}<span class="cc-badge">+${fmt(state.pending)}</span>` : esc(t('refresh'));
     scan.title = state.pending ? t('pendingTip', { n: state.pending }) : t('refreshTip');
     if (!total) { status(''); return; }
-    if (!activeCount() && !n) { status(esc(t('statusPickPreset'))); return; }
+    if (!effectiveCount() && !n) { status(esc(t('statusPickPreset'))); return; }
     status(n ? t('statusToDelete', { chats: chats(n) }) + (matchedN != null ? t('statusMatchedTail', { n: matchedN }) : '') : t('statusMatched', { n: matchedN ?? 0 }));
   }
 
@@ -1039,6 +1070,8 @@
   async function runScan(quick = false) {
     if (state.scanning) { if (!quick && !state.quick) { state.stop = true; $('#cc-scan').disabled = true; $('#cc-scan').textContent = t('stopping'); } return; }
     state.scanning = true; state.stop = false; state.quick = quick;
+    let failed = false;
+    $('#cc-del').disabled = true;   // удаление во время скана вернуло бы удалённые чаты в таблицу
     const btn = $('#cc-scan');
     btn.className = ''; btn.hidden = false; btn.textContent = quick ? t('loading') : t('stop'); btn.disabled = quick;
     if (!state.rows.length) $('#cc-list').innerHTML = emptyState();
@@ -1083,10 +1116,10 @@
         rows.forEach((r) => r.toolNames.forEach((t) => { tc[t] = (tc[t] || 0) + 1; }));
         state.allTools = Object.keys(tc).sort((a, b) => tc[b] - tc[a]);
       }
-    } catch (e) { status(esc(t('scanFailed', { err: e.message }))); console.error(e); }
+    } catch (e) { failed = true; status(esc(t('scanFailed', { err: e.message }))); console.error(e); }
     state.scanning = false; progress(null);
     btn.disabled = false;
-    const keep = state.stop ? $('#cc-status').innerHTML : null;
+    const keep = state.stop || failed ? $('#cc-status').innerHTML : null;
     renderFilters(); renderTable();
     if (keep) status(keep);
     state.quick = false;
@@ -1099,7 +1132,8 @@
       const page = await api(`/organizations/${state.org}/chat_conversations?limit=50&offset=0`);
       const known = new Map(state.rows.map((r) => [r.uuid, r.updated_at]));
       const n = page.filter((c) => known.get(c.uuid) !== c.updated_at).length;
-      if (n !== state.pending) { state.pending = n; updateCount(); }
+      // смотрим только первые 50 — меньшее число не должно перетирать посчитанное быстрым сканом
+      if (n > state.pending) { state.pending = n; updateCount(); }
     } catch {}
   }
   setInterval(checkPending, 60000);
@@ -1128,15 +1162,28 @@
   };
 
   $('#cc-del').onclick = async () => {
+    if (state.scanning || state.deleting) return;
     const uuids = [...state.selected].filter((u) => !state.rows.find((r) => r.uuid === u)?.starred);
     if (!uuids.length) return;
     const withBackup = $('#cc-backup').checked;
+    const hidden = uuids.filter((u) => !state.shown?.has(u)).length;
     const okDel = await dialog({ title: t('delTitle', { chats: chats(uuids.length) }), danger: true, ok: t('deleteN', { n: uuids.length }),
-      text: t(withBackup ? 'delTextBackup' : 'delTextNoBackup') });
+      text: t(withBackup ? 'delTextBackup' : 'delTextNoBackup') + (hidden ? ' ' + t('delHidden', { n: hidden }) : '') });
     if (!okDel) return;
     const del = $('#cc-del');
-    const lock = (on) => { state.deleting = on; for (const id of ['#cc-del', '#cc-export', '#cc-scan', '#cc-backup']) $(id).disabled = on; };
+    const lock = (on) => { state.deleting = on; for (const id of ['#cc-del', '#cc-export', '#cc-scan', '#cc-backup', '#cc-clear']) $(id).disabled = on; };
     lock(true);
+    // звезду могли поставить после скана, в другой вкладке: перечитываем список прямо перед удалением
+    let skipped = 0;
+    try {
+      del.textContent = t('checking');
+      const fresh = new Map((await listAll(state.org, () => {})).map((c) => [c.uuid, c]));
+      const keep = uuids.filter((u) => fresh.has(u) && !fresh.get(u).is_starred);
+      skipped = uuids.length - keep.length;
+      uuids.splice(0, uuids.length, ...keep);
+      for (const r of state.rows) if (fresh.get(r.uuid)?.is_starred) r.starred = true;
+    } catch (e) { lock(false); updateCount(); status(esc(t('scanFailed', { err: e.message }))); return; }
+    if (!uuids.length) { lock(false); renderTable(); status(esc(t('nothingLeft'))); return; }
     if (withBackup) del.textContent = t('preparingBackup');
     const saved = withBackup ? await backup(uuids) : uuids.length;
     if (withBackup && saved < uuids.length && !(await dialog({ title: t('backupIncompleteTitle'), danger: true, ok: t('deleteAnyway'),
@@ -1152,9 +1199,12 @@
       if ((ok + fail) % 5 === 0 || !left) status(t('deletingStatus', { done: ok + fail, total: uuids.length }));
     });
     state.rows = state.rows.filter((r) => !gone.has(r.uuid));
+    // повторы считаются заново: оставшаяся копия больше не повтор
+    for (const r of state.rows) r.dup = 0;
+    markDuplicates(state.rows);
     gone.forEach((u) => { state.manualOn.delete(u); state.manualOff.delete(u); });
     lock(false); progress(null); renderTable();
-    status(t('deletedStatus', { chats: chats(ok) }) + (fail ? esc(t('deletedFail', { n: fail })) : '') + esc(t('deletedReload')));
+    status(t('deletedStatus', { chats: chats(ok) }) + (fail ? esc(t('deletedFail', { n: fail })) : '') + (skipped ? esc(t('deletedSkipped', { n: skipped })) : '') + esc(t('deletedReload')));
   };
 
   // ======================= запуск =======================
