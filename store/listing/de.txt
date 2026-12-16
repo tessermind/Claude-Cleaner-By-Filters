@@ -1,0 +1,37 @@
+Claude Cleaner By Filters findet überflüssige Chats auf claude.ai und löscht sie gesammelt, während Ihre langen Arbeitschats erhalten bleiben.
+
+Wer Claude jeden Tag nutzt, hat bald eine Chatliste voller Ein-Wort-Übersetzungen, kurzer Faktenchecks, versehentlich geöffneter Chats und doppelt gestellter Fragen. Auf claude.ai lassen sie sich nur einzeln oder über die Auswahl von Titeln löschen. Diese Erweiterung schaut dagegen in jeden Chat hinein: wie viele Nachrichten er hat, wie lang sie sind, ob Code, Dateien oder Tool-Nutzung vorkommen und wie alt er ist.
+
+SO FUNKTIONIERT ES
+1. Öffnen Sie claude.ai und klicken Sie auf das Symbol der Erweiterung. Über der Seite öffnet sich ein Panel.
+2. Klicken Sie auf „Chats scannen“. Jeder Chat wird einmal gelesen, seine Statistik bleibt in Ihrem Browser, daher lesen spätere Scans nur neue und geänderte Chats.
+3. Wählen Sie eine Vorlage wie „Einzelfragen“ oder „Alt und inaktiv“, oder kombinieren Sie die Filter selbst.
+4. Gehen Sie die Liste durch. Fahren Sie mit der Maus über das Augensymbol, um einen Chat zu lesen, ohne das Panel zu verlassen, und entfernen Sie das Häkchen bei allem, was Sie behalten möchten.
+5. Klicken Sie auf „Löschen“. Vorher wird eine JSON-Sicherung mit dem vollständigen Text dieser Chats heruntergeladen.
+
+35 FILTER IN 6 GRUPPEN
+Umfang: Ihre Nachrichten, Antworten von Claude, Zeichenzahl, Länge der ersten Frage, Bearbeitungen und Neugenerierungen.
+Zeit: erstellt, zuletzt geändert, Tage ohne Änderung, Dauer der Unterhaltung.
+Status: keine Antwort auf Ihre letzte Nachricht, dieselbe Frage in einem neueren Chat erneut gestellt, ungelesene Antworten, kein Titel.
+Text: enthält oder enthält keine Wörter, im Titel, in der ersten Nachricht, in Ihren Nachrichten, im ganzen Chat oder in Dateinamen; reguläre Ausdrücke werden unterstützt.
+Inhalt: angehängte Dateien, Bilder, Codeblöcke, Artefakte, Websuche, Browsersteuerung, MCP-Konnektoren, erweitertes Denken, ein bestimmtes Tool.
+Projekt und Modell.
+
+11 FERTIGE VORLAGEN
+Leer, versehentlich gestartet, Einzelfragen, kurze Nachfragen, kurze Sitzungen, abgebrochen, Wiederholungen, einmalige Websuchen, ungelesene Antworten älter als ein Monat, alt und inaktiv, alt und kurz. Eigene Filterkombinationen lassen sich als Vorlagen speichern.
+
+SICHERHEIT
+Favoriten werden nie gelöscht. Solange kein Filter aktiv ist, wird nichts ausgewählt. Unmittelbar vor dem Löschen lädt die Erweiterung die Chatliste neu und überspringt Chats, die Sie nach dem Scan als Favorit markiert haben. Das Löschen muss bestätigt werden, der Fokus liegt dabei auf „Abbrechen“. Die Sicherung vor dem Löschen ist standardmäßig eingeschaltet.
+
+TABELLE
+Sortieren Sie nach jeder Spalte, ziehen Sie Spalten an eine andere Position, ändern Sie ihre Breite, benennen Sie sie um oder ersetzen Sie sie durch eine der 31 verfügbaren Spalten.
+
+DATENSCHUTZ
+Die Erweiterung kommuniziert ausschließlich mit claude.ai, über die Sitzung, in der Sie bereits angemeldet sind. Sie hat keine Server, keine Analysedienste und keinen Remote-Code. Die Statistiken bleiben in Ihrem Browser, die Schaltfläche „Gespeicherte Daten löschen“ entfernt sie. Datenschutzerklärung: https://tessermind.github.io/Claude-Cleaner-By-Filters/privacy.html
+
+Die Oberfläche ist auf Englisch, Russisch, Spanisch, Portugiesisch (Brasilien), Deutsch, Französisch, Italienisch, Japanisch, Koreanisch und vereinfachtem Chinesisch verfügbar.
+
+Anleitung: https://tessermind.github.io/Claude-Cleaner-By-Filters/
+Quellcode: https://github.com/tessermind/Claude-Cleaner-By-Filters
+
+Claude Cleaner By Filters ist ein unabhängiges Tool. Es wurde nicht von Anthropic entwickelt, wird nicht von Anthropic unterstützt und steht in keiner Verbindung zu Anthropic. Claude ist eine Marke von Anthropic.

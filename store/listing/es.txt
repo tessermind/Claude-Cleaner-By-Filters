@@ -1,0 +1,37 @@
+Claude Cleaner By Filters encuentra los chats inútiles en claude.ai y los elimina en bloque, y tus chats de trabajo largos se quedan donde están.
+
+Si usas Claude a diario, la lista de chats se llena de traducciones de una sola palabra, comprobaciones rápidas de datos, chats abiertos por error y preguntas que hiciste dos veces. claude.ai permite eliminarlos uno a uno o seleccionando títulos. Esta extensión mira dentro de cada chat: cuántos mensajes tiene, qué longitud tienen, si hay código, archivos o uso de herramientas y qué antigüedad tiene.
+
+CÓMO FUNCIONA
+1. Abre claude.ai y haz clic en el icono de la extensión. Se abre un panel sobre la página.
+2. Haz clic en «Analizar chats». Cada chat se lee una sola vez y sus estadísticas se guardan en tu navegador, así que los análisis posteriores solo leen los chats nuevos y los modificados.
+3. Elige un ajuste como «Preguntas sueltas» o «Antiguos e inactivos», o combina los filtros tú mismo.
+4. Revisa la lista. Pasa el cursor por el icono del ojo para leer un chat sin salir del panel y desmarca lo que quieras conservar.
+5. Haz clic en «Eliminar». Antes se descarga una copia en JSON con el texto completo de esos chats.
+
+35 FILTROS EN 6 GRUPOS
+Tamaño: tus mensajes, las respuestas de Claude, número de caracteres, longitud de la primera pregunta, ediciones y regeneraciones.
+Tiempo: creación, último cambio, días sin cambios, cuánto duró la conversación.
+Estado: sin respuesta a tu último mensaje, la misma pregunta hecha de nuevo en un chat más reciente, respuestas sin leer, sin título.
+Texto: contiene o no contiene palabras, en el título, el primer mensaje, tus mensajes, todo el chat o los nombres de archivo; admite expresiones regulares.
+Contenido: archivos adjuntos, imágenes, bloques de código, artefactos, búsqueda web, control del navegador, conectores MCP, razonamiento extendido, una herramienta concreta.
+Proyecto y modelo.
+
+11 AJUSTES PREDEFINIDOS
+Vacíos, inicios accidentales, preguntas sueltas, consultas rápidas, sesiones rápidas, abandonados, repetidos, búsquedas web sueltas, respuestas sin leer de hace más de un mes, antiguos e inactivos, antiguos y cortos. Puedes guardar tus propias combinaciones de filtros como ajustes.
+
+SEGURIDAD
+Los chats destacados nunca se eliminan. Si no hay ningún filtro activo, no se selecciona nada. Justo antes de eliminar, la extensión vuelve a cargar la lista de chats y omite los que destacaste después del análisis. La eliminación pide confirmación, con el foco en «Cancelar». La copia antes de eliminar está activada por defecto.
+
+TABLA
+Ordena por cualquier columna, arrastra las columnas para cambiar su orden, cambia su ancho, renómbralas o sustitúyelas por cualquiera de las 31 columnas disponibles.
+
+PRIVACIDAD
+La extensión solo se comunica con claude.ai, a través de la sesión que ya tienes iniciada. No tiene servidores, analítica ni código remoto. Las estadísticas se quedan en tu navegador y el botón «Borrar datos guardados» las elimina. Política de privacidad: https://tessermind.github.io/Claude-Cleaner-By-Filters/privacy.html
+
+La interfaz está disponible en inglés, ruso, español, portugués (Brasil), alemán, francés, italiano, japonés, coreano y chino simplificado.
+
+Guía: https://tessermind.github.io/Claude-Cleaner-By-Filters/
+Código fuente: https://github.com/tessermind/Claude-Cleaner-By-Filters
+
+Claude Cleaner By Filters es una herramienta independiente. No ha sido creada ni respaldada por Anthropic, ni está afiliada a Anthropic. Claude es una marca comercial de Anthropic.

@@ -1,0 +1,37 @@
+Claude Cleaner By Filters repère les chats inutiles sur claude.ai et les supprime en masse, tandis que vos longs chats de travail restent en place.
+
+Si vous utilisez Claude tous les jours, la liste des chats se remplit de traductions d'un seul mot, de vérifications rapides, de chats ouverts par erreur et de questions posées deux fois. claude.ai permet de les supprimer un par un ou en sélectionnant des titres. Cette extension regarde l'intérieur de chaque chat : combien de messages il contient, leur longueur, la présence de code, de fichiers ou d'outils, et son ancienneté.
+
+FONCTIONNEMENT
+1. Ouvrez claude.ai et cliquez sur l'icône de l'extension. Un panneau s'ouvre par-dessus la page.
+2. Cliquez sur « Analyser les chats ». Chaque chat est lu une seule fois et ses statistiques restent dans votre navigateur, si bien que les analyses suivantes ne lisent que les chats nouveaux ou modifiés.
+3. Choisissez un préréglage comme « Questions ponctuelles » ou « Anciens et inactifs », ou combinez vous-même les filtres.
+4. Parcourez la liste. Survolez l'icône en forme d'œil pour lire un chat sans quitter le panneau, et décochez ce que vous voulez garder.
+5. Cliquez sur « Supprimer ». Une sauvegarde JSON contenant le texte complet de ces chats est d'abord téléchargée.
+
+35 FILTRES EN 6 GROUPES
+Taille : vos messages, les réponses de Claude, le nombre de caractères, la longueur de la première question, les modifications et les régénérations.
+Temps : création, dernière modification, jours sans modification, durée de la conversation.
+État : pas de réponse à votre dernier message, même question reposée dans un chat plus récent, réponses non lues, pas de titre.
+Texte : contient ou ne contient pas certains mots, dans le titre, le premier message, vos messages, tout le chat ou les noms de fichiers ; expressions régulières prises en charge.
+Contenu : fichiers joints, images, blocs de code, artefacts, recherche Web, contrôle du navigateur, connecteurs MCP, réflexion étendue, un outil précis.
+Projet et modèle.
+
+11 PRÉRÉGLAGES PRÊTS À L'EMPLOI
+Vides, démarrages accidentels, questions ponctuelles, recherches rapides, sessions rapides, abandonnés, doublons, recherches Web ponctuelles, réponses non lues de plus d'un mois, anciens et inactifs, anciens et courts. Vous pouvez enregistrer vos propres combinaisons de filtres comme préréglages.
+
+SÉCURITÉ
+Les chats favoris ne sont jamais supprimés. Si aucun filtre n'est activé, rien n'est sélectionné. Juste avant la suppression, l'extension recharge la liste des chats et ignore ceux que vous avez mis en favori après l'analyse. La suppression demande une confirmation, avec le focus sur « Annuler ». La sauvegarde avant suppression est activée par défaut.
+
+TABLEAU
+Triez selon n'importe quelle colonne, faites glisser les colonnes pour les réorganiser, redimensionnez-les, renommez-les ou remplacez-les par l'une des 31 colonnes disponibles.
+
+CONFIDENTIALITÉ
+L'extension communique uniquement avec claude.ai, via la session à laquelle vous êtes déjà connecté. Elle n'a ni serveurs, ni outils d'analyse, ni code distant. Les statistiques restent dans votre navigateur, et le bouton « Effacer les données enregistrées » les supprime. Politique de confidentialité : https://tessermind.github.io/Claude-Cleaner-By-Filters/privacy.html
+
+L'interface est disponible en anglais, russe, espagnol, portugais (Brésil), allemand, français, italien, japonais, coréen et chinois simplifié.
+
+Guide : https://tessermind.github.io/Claude-Cleaner-By-Filters/
+Code source : https://github.com/tessermind/Claude-Cleaner-By-Filters
+
+Claude Cleaner By Filters est un outil indépendant. Il n'est ni développé, ni approuvé par Anthropic, et n'est pas affilié à Anthropic. Claude est une marque commerciale d'Anthropic.
