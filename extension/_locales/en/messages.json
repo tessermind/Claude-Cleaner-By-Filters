@@ -1,0 +1,11 @@
+{
+  "extName": {
+    "message": "Claude Cleaner By Filters"
+  },
+  "extDescription": {
+    "message": "Find and bulk-delete junk claude.ai chats with 35 filters by size, content, date and tools. Starred chats are never touched."
+  },
+  "actionTitle": {
+    "message": "Clean up claude.ai chats"
+  }
+}

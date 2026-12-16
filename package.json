@@ -1,0 +1,14 @@
+{
+  "name": "claude-cleaner-by-filters",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "zip": "node tools/build.mjs --zip",
+    "test": "node tools/build.mjs && node tests/panel.test.mjs extension/content.js"
+  },
+  "devDependencies": {
+    "fake-indexeddb": "^6.0.0",
+    "jsdom": "^26.0.0"
+  }
+}

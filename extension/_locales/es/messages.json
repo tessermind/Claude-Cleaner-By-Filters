@@ -1,0 +1,11 @@
+{
+  "extName": {
+    "message": "Claude Cleaner By Filters"
+  },
+  "extDescription": {
+    "message": "Busca y borra en bloque chats inútiles de claude.ai con 35 filtros: tamaño, contenido, fecha y herramientas. No toca los destacados."
+  },
+  "actionTitle": {
+    "message": "Limpiar chats de claude.ai"
+  }
+}

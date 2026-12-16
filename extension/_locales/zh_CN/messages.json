@@ -1,0 +1,11 @@
+{
+  "extName": {
+    "message": "Claude Cleaner By Filters"
+  },
+  "extDescription": {
+    "message": "使用 35 个筛选条件，按大小、内容、日期和工具查找并批量删除 claude.ai 上的无用聊天。已加星标的聊天不会被删除。"
+  },
+  "actionTitle": {
+    "message": "清理 claude.ai 聊天"
+  }
+}

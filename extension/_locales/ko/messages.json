@@ -1,0 +1,11 @@
+{
+  "extName": {
+    "message": "Claude Cleaner By Filters"
+  },
+  "extDescription": {
+    "message": "크기, 내용, 날짜, 도구 기준 필터 35개로 claude.ai의 불필요한 채팅을 찾아 일괄 삭제합니다. 별표 표시한 채팅은 건드리지 않습니다."
+  },
+  "actionTitle": {
+    "message": "claude.ai 채팅 정리"
+  }
+}
