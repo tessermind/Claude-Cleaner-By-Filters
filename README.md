@@ -8,6 +8,10 @@ The extension is unofficial and not affiliated with Anthropic.
 - [Privacy policy](https://tessermind.github.io/Claude-Cleaner-By-Filters/privacy.html)
 - [Download a build](https://github.com/tessermind/Claude-Cleaner-By-Filters/releases)
 
+## Support
+
+The extension is free. You can support it on [Ko-fi](https://ko-fi.com/oscarlumiere) or [Boosty](https://boosty.to/iozz).
+
 ## Development
 
 Requires Node.js 20 or newer.

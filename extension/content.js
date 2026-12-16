@@ -23,7 +23,7 @@
   const MAX_ROWS = 1000;
   const LS_LANG = 'claudeCleaner.lang';
   const NO_PROJECT = '__none__';         // внутренний код «без проекта»; на экране — перевод
-  const DONATE_URL = '';                 // ссылка «Поддержать»; пустая — кнопка скрыта
+  const DONATE = { kofi: ['Ko-fi', 'https://ko-fi.com/oscarlumiere'], boosty: ['Boosty', 'https://boosty.to/iozz'] };
   const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
   // ======================= язык интерфейса =======================
@@ -438,9 +438,8 @@
   #cc-stats{color:var(--muted);font-size:13px;font-variant-numeric:tabular-nums;margin-right:auto}
   #cc-head select#cc-lang{width:auto;max-width:170px;border-color:transparent;background:transparent;color:var(--muted)}
   #cc-head select#cc-lang:hover{color:var(--text);background:var(--ghost-hover)}
-  #cc-donate{display:inline-flex;align-items:center;height:32px;padding:0 12px;border-radius:var(--r);font-size:13px;color:var(--brand-text);text-decoration:none;transition:background-color var(--fast) ease-out}
-  #cc-donate:hover{background:var(--brand-tint)}
-  #cc-donate[hidden]{display:none}
+  #cc-root #cc-donate{color:var(--brand-text)}
+  #cc-root #cc-donate:hover{background:var(--brand-tint)}
   .cc-badge{display:inline-block;margin-left:6px;padding:0 6px;border-radius:9px;background:var(--warn);color:var(--on-warn);font-size:11px;line-height:17px;font-weight:600}
 
   #cc-body{display:flex;flex:1;min-height:0}
@@ -564,7 +563,7 @@
     <div id="cc-head">
       <h1>Claude Cleaner By Filters</h1>
       <span id="cc-stats"></span>
-      <a id="cc-donate" class="ghost" target="_blank" rel="noopener" data-i18n="donate" data-i18n-title="donateTip" hidden></a>
+      <button id="cc-donate" class="ghost" data-i18n="donate" data-i18n-title="donateTip"></button>
       <select id="cc-lang" class="ghost" data-i18n-aria="language"></select>
       <button id="cc-scan" class="primary"></button>
       <button id="cc-close" class="ghost icon" data-i18n-title="closeTip" data-i18n-aria="close">✕</button>
@@ -1168,7 +1167,12 @@
     try { localStorage.setItem(LS_LANG, lang); } catch {}
     closePeek(); closeMenu(); applyStatic(); renderPresets(); renderFilters(); renderTable();
   };
-  if (DONATE_URL) { $('#cc-donate').href = DONATE_URL; $('#cc-donate').hidden = false; }
+  // из России Ko-fi неудобен, иностранцам неудобен Boosty — порядок по языку интерфейса
+  $('#cc-donate').onclick = (e) => {
+    const r = e.target.getBoundingClientRect();
+    const order = lang === 'ru' ? ['boosty', 'kofi'] : ['kofi', 'boosty'];
+    openMenu(r.left, r.bottom + 4, order.map((k) => ({ label: DONATE[k][0], run: () => window.open(DONATE[k][1], '_blank', 'noopener') })));
+  };
   applyStatic(); renderPresets(); renderFilters(); renderTable();
   root.addEventListener('keydown', (e) => {
     if (e.key !== 'Escape') return;

@@ -168,4 +168,11 @@ console.log('RELOAD: full reads', fullReads, '| button', w2.document.querySelect
   const ru = [...w.document.querySelector('#cc-root').querySelectorAll('*')].map((e) => [...e.childNodes].filter((n) => n.nodeType === 3).map((n) => n.textContent).join('')).join(' ').match(/[А-Яа-яЁё]{3,}/g) || [];
   console.log('LANG en leftover Cyrillic (chat data excluded):', [...new Set(ru)].filter((x) => !/Перевод|Важный|Избранный|Старый|проект|Дубль|слова|короткий|новый|переведи|яблоко|пусто|Мой|старый|Совсем/.test(x)).join(', ') || 'none');
 }
+{
+  const opened = []; w.open = (u) => opened.push(u);
+  $('#cc-donate').click();
+  const items = [...w.document.querySelectorAll('#cc-menu [data-mi]')].map((d) => d.textContent);
+  w.document.querySelector('#cc-menu [data-mi="0"]').click();
+  console.log('DONATE', $('#cc-donate').textContent, '| menu:', items.join(', '), '| opened:', opened.join(' '));
+}
 process.exit(0);

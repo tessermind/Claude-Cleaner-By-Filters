@@ -126,6 +126,10 @@ Right-click a column header to rename it, remove it, replace it with another col
 
 The panel is available in English, Russian, Spanish, Portuguese (Brazil), German, French, Italian, Japanese, Korean and Simplified Chinese. It follows your browser language; to change it, use the language menu at the top of the panel.
 
+## Support
+
+The extension is free. If it saved you time, you can support its development on [Ko-fi](https://ko-fi.com/oscarlumiere) or [Boosty](https://boosty.to/iozz). The same links are behind the **Support** button at the top of the panel.
+
 ## Questions
 
 **Does the extension send my chats anywhere?** No. It talks only to claude.ai, using the session you are already signed in with. The statistics and settings stay in your browser. The [privacy policy](privacy.html) lists exactly what is stored.
