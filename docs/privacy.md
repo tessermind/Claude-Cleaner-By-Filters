@@ -1,5 +1,5 @@
 ---
-title: Privacy policy · Claude Cleaner By Filters
+title: Privacy policy · Claude Cleaner with Filters
 lang: en
 ---
 
@@ -9,7 +9,7 @@ lang: en
 
 Last updated: December 16, 2026
 
-This policy covers the Claude Cleaner By Filters extension for Chrome, published by TSRMD. The extension has no servers, so the developer never receives your data.
+This policy covers the Claude Cleaner with Filters extension for Chrome, published by TSRMD. The extension has no servers, so the developer never receives your data.
 
 ## What the extension reads
 
@@ -47,4 +47,4 @@ If this policy changes, the new version will be published on this page with a ne
 
 ## Contact
 
-Questions about this policy: [open an issue on GitHub](https://github.com/tessermind/Claude-Cleaner-By-Filters/issues).
+Questions about this policy: [open an issue on GitHub](https://github.com/tessermind/Claude-Cleaner-With-Filters/issues).

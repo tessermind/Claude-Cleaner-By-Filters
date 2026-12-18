@@ -1,12 +1,12 @@
 ---
-title: Claude Cleaner By Filters
+title: Claude Cleaner with Filters
 description: A Chrome extension that finds junk chats on claude.ai with filters and deletes them in bulk.
 lang: en
 ---
 
 [Русская версия](ru/) · [Privacy policy](privacy.html)
 
-Claude Cleaner By Filters is a Chrome extension for people with hundreds of chats on claude.ai. It reads each chat once, counts messages, characters, code blocks, files and tool calls, and then lets you pick the chats to delete with filters. One-word translation requests, empty chats, and questions you asked twice can be cleared in a few minutes while the long working chats stay.
+Claude Cleaner with Filters is a Chrome extension for people with hundreds of chats on claude.ai. It reads each chat once, counts messages, characters, code blocks, files and tool calls, and then lets you pick the chats to delete with filters. One-word translation requests, empty chats, and questions you asked twice can be cleared in a few minutes while the long working chats stay.
 
 The extension is free, unofficial, and not affiliated with Anthropic.
 
@@ -16,12 +16,12 @@ The extension is free, unofficial, and not affiliated with Anthropic.
 
 **From a zip file** (for testing before the store release):
 
-1. Download the latest `claude-cleaner-by-filters-*.zip` from [Releases](https://github.com/tessermind/Claude-Cleaner-By-Filters/releases) and unzip it into a folder you won't delete.
+1. Download the latest `claude-cleaner-with-filters-*.zip` from [Releases](https://github.com/tessermind/Claude-Cleaner-With-Filters/releases) and unzip it into a folder you won't delete.
 2. Open `chrome://extensions` in Chrome.
 3. Turn on **Developer mode** in the top right corner.
 4. Click **Load unpacked** and choose the unzipped folder (the one with `manifest.json` inside).
 
-To keep the button in view, click the puzzle-piece icon on the Chrome toolbar and pin Claude Cleaner By Filters.
+To keep the button in view, click the puzzle-piece icon on the Chrome toolbar and pin Claude Cleaner with Filters.
 
 ## Step-by-step guide
 
@@ -141,7 +141,7 @@ The extension is free. If it saved you time, you can support its development on 
 
 **How do I remove the stored statistics?** Click **Clear saved data** at the bottom of the filter list. The extension keeps the statistics in claude.ai's site storage, so removing the extension alone doesn't delete them; clear them with that button first.
 
-**Something doesn't work.** Open an [issue on GitHub](https://github.com/tessermind/Claude-Cleaner-By-Filters/issues) and describe what you did and what happened. Don't paste chat text or backups into the issue.
+**Something doesn't work.** Open an [issue on GitHub](https://github.com/tessermind/Claude-Cleaner-With-Filters/issues) and describe what you did and what happened. Don't paste chat text or backups into the issue.
 
 ---
 

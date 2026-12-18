@@ -1,5 +1,5 @@
 ---
-title: Политика конфиденциальности · Claude Cleaner By Filters
+title: Политика конфиденциальности · Claude Cleaner with Filters
 lang: ru
 ---
 
@@ -9,7 +9,7 @@ lang: ru
 
 Обновлено 16 декабря 2026 года.
 
-Политика относится к расширению Claude Cleaner By Filters для Chrome, издатель TSRMD. Своих серверов у расширения нет, поэтому разработчик ваши данные не получает.
+Политика относится к расширению Claude Cleaner with Filters для Chrome, издатель TSRMD. Своих серверов у расширения нет, поэтому разработчик ваши данные не получает.
 
 ## Что расширение читает
 
@@ -47,4 +47,4 @@ lang: ru
 
 ## Контакты
 
-Вопросы по политике: [создайте issue на GitHub](https://github.com/tessermind/Claude-Cleaner-By-Filters/issues).
+Вопросы по политике: [создайте issue на GitHub](https://github.com/tessermind/Claude-Cleaner-With-Filters/issues).

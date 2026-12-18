@@ -1,6 +1,6 @@
 {
   "extName": {
-    "message": "Claude Cleaner By Filters"
+    "message": "Claude Cleaner with Filters"
   },
   "extDescription": {
     "message": "Находит и массово удаляет мусорные чаты claude.ai: 35 фильтров по размеру, содержимому, датам и инструментам. Избранное не трогает."

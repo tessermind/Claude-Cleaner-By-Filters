@@ -1,4 +1,4 @@
-Claude Cleaner By Filters は、claude.ai 上の不要なチャットを見つけてまとめて削除します。長い作業用のチャットはそのまま残ります。
+Claude Cleaner with Filters は、claude.ai 上の不要なチャットを見つけてまとめて削除します。長い作業用のチャットはそのまま残ります。
 
 Claude を毎日使っていると、チャット一覧は単語ひとつの翻訳、ちょっとした事実確認、誤って開いたチャット、同じ質問の繰り返しで埋まっていきます。claude.ai では 1 件ずつ削除するか、タイトルを見て選んで削除するしかありません。この拡張機能は各チャットの中身を確認します。メッセージの数と長さ、コード・ファイル・ツール使用の有無、作成からの経過期間などです。
 
@@ -27,11 +27,11 @@ Claude を毎日使っていると、チャット一覧は単語ひとつの翻�
 任意の列で並べ替えられます。列はドラッグで順番を変えたり、幅を変えたり、名前を変えたり、31 種類の列から別の列に差し替えたりできます。
 
 プライバシー
-この拡張機能が通信するのは claude.ai だけで、すでにログインしているセッションを使います。独自のサーバー、アクセス解析、リモートコードはありません。統計情報はブラウザ内に保存され、「保存データを消去」ボタンで削除できます。プライバシーポリシー：https://tessermind.github.io/Claude-Cleaner-By-Filters/privacy.html
+この拡張機能が通信するのは claude.ai だけで、すでにログインしているセッションを使います。独自のサーバー、アクセス解析、リモートコードはありません。統計情報はブラウザ内に保存され、「保存データを消去」ボタンで削除できます。プライバシーポリシー：https://tessermind.github.io/Claude-Cleaner-With-Filters/privacy.html
 
 インターフェースは英語、ロシア語、スペイン語、ポルトガル語（ブラジル）、ドイツ語、フランス語、イタリア語、日本語、韓国語、簡体字中国語の 10 言語に対応しています。
 
-ガイド：https://tessermind.github.io/Claude-Cleaner-By-Filters/
-ソースコード：https://github.com/tessermind/Claude-Cleaner-By-Filters
+ガイド：https://tessermind.github.io/Claude-Cleaner-With-Filters/
+ソースコード：https://github.com/tessermind/Claude-Cleaner-With-Filters
 
-Claude Cleaner By Filters は独立したツールです。Anthropic が作成したものではなく、Anthropic の承認を受けたものでも、Anthropic と提携しているものでもありません。Claude は Anthropic の商標です。
+Claude Cleaner with Filters は独立したツールです。Anthropic が作成したものではなく、Anthropic の承認を受けたものでも、Anthropic と提携しているものでもありません。Claude は Anthropic の商標です。

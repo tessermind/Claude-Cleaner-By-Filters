@@ -7,7 +7,7 @@ import zlib from 'node:zlib';
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname.replace(/^\/(\w:)/, '$1')), '..');
 const LOC = path.join(ROOT, 'locales');
 const EXT = path.join(ROOT, 'extension');
-const NAME = 'Claude Cleaner By Filters';
+const NAME = 'Claude Cleaner with Filters';
 
 const en = JSON.parse(fs.readFileSync(path.join(LOC, 'en.json'), 'utf8'));
 const phs = (v) => new Set((typeof v === 'object' ? Object.values(v).join(' ') : v).match(/\{\w+\}/g) || []);
@@ -77,7 +77,7 @@ if (process.argv.includes('--zip')) {
   end.writeUInt32LE(0x06054b50, 0); end.writeUInt16LE(files.length, 8); end.writeUInt16LE(files.length, 10); end.writeUInt32LE(cd.length, 12); end.writeUInt32LE(off, 16);
   fs.mkdirSync(path.join(ROOT, 'dist'), { recursive: true });
   for (const old of fs.readdirSync(path.join(ROOT, 'dist'))) if (old.endsWith('.zip')) fs.rmSync(path.join(ROOT, 'dist', old));
-  const out = path.join(ROOT, 'dist', `claude-cleaner-by-filters-${manifest.version}.zip`);
+  const out = path.join(ROOT, 'dist', `claude-cleaner-with-filters-${manifest.version}.zip`);
   fs.writeFileSync(out, Buffer.concat([...local, cd, end]));
   console.log('zip:', out, files.length, 'файлов');
 }

@@ -1,4 +1,4 @@
-Claude Cleaner By Filters trova le chat inutili su claude.ai e le elimina in blocco, mentre le chat di lavoro lunghe restano al loro posto.
+Claude Cleaner with Filters trova le chat inutili su claude.ai e le elimina in blocco, mentre le chat di lavoro lunghe restano al loro posto.
 
 Se usi Claude ogni giorno, l'elenco delle chat si riempie di traduzioni di una parola, verifiche veloci, chat aperte per sbaglio e domande fatte due volte. claude.ai permette di eliminarle una alla volta o scegliendole per titolo. Questa estensione invece guarda dentro ogni chat: quanti messaggi contiene, quanto sono lunghi, se ci sono codice, file o uso di strumenti, quanto è vecchia.
 
@@ -27,11 +27,11 @@ TABELLA
 Puoi ordinare per qualsiasi colonna, trascinare le colonne per cambiarne l'ordine, ridimensionarle, rinominarle o sostituirle con una delle 31 colonne disponibili.
 
 PRIVACY
-L'estensione comunica solo con claude.ai, tramite la sessione con cui hai già effettuato l'accesso. Non ha server, strumenti di analisi né codice remoto. Le statistiche restano nel browser e il pulsante «Cancella dati salvati» le rimuove. Informativa sulla privacy: https://tessermind.github.io/Claude-Cleaner-By-Filters/privacy.html
+L'estensione comunica solo con claude.ai, tramite la sessione con cui hai già effettuato l'accesso. Non ha server, strumenti di analisi né codice remoto. Le statistiche restano nel browser e il pulsante «Cancella dati salvati» le rimuove. Informativa sulla privacy: https://tessermind.github.io/Claude-Cleaner-With-Filters/privacy.html
 
 L'interfaccia è disponibile in inglese, russo, spagnolo, portoghese (Brasile), tedesco, francese, italiano, giapponese, coreano e cinese semplificato.
 
-Guida: https://tessermind.github.io/Claude-Cleaner-By-Filters/
-Codice sorgente: https://github.com/tessermind/Claude-Cleaner-By-Filters
+Guida: https://tessermind.github.io/Claude-Cleaner-With-Filters/
+Codice sorgente: https://github.com/tessermind/Claude-Cleaner-With-Filters
 
-Claude Cleaner By Filters è uno strumento indipendente. Non è realizzato né approvato da Anthropic e non è affiliato ad Anthropic. Claude è un marchio di Anthropic.
+Claude Cleaner with Filters è uno strumento indipendente. Non è realizzato né approvato da Anthropic e non è affiliato ad Anthropic. Claude è un marchio di Anthropic.

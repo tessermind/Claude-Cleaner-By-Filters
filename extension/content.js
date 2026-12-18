@@ -1,5 +1,5 @@
 // ==UserScript==
-// @name         Claude Cleaner By Filters
+// @name         Claude Cleaner with Filters
 // @namespace    claude-cleaner
 // @version      2.0
 // @description  Bulk-delete claude.ai chats with flexible filters. Starred chats are never touched.
@@ -581,7 +581,7 @@
   root.innerHTML = `
     <style>${css.replace(/\/\*[\s\S]*?\*\//g, '')}</style>
     <div id="cc-head">
-      <h1>Claude Cleaner By Filters</h1>
+      <h1>Claude Cleaner with Filters</h1>
       <span id="cc-stats"></span>
       <button id="cc-donate" class="ghost" data-i18n="donate" data-i18n-title="donateTip"></button>
       <select id="cc-lang" class="ghost" data-i18n-aria="language"></select>
@@ -1248,7 +1248,7 @@
   } else if (typeof GM_info !== 'undefined') {
     const b = document.createElement('button');
     b.textContent = '🧹';
-    b.title = 'Claude Cleaner By Filters';
+    b.title = 'Claude Cleaner with Filters';
     b.style.cssText = 'position:fixed;bottom:14px;right:14px;z-index:99998;font-size:18px;border-radius:50%;width:40px;height:40px;border:1px solid #555;background:#262624;cursor:pointer';
     b.onclick = show;
     document.body.appendChild(b);

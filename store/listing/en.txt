@@ -1,37 +1,37 @@
-Claude Cleaner By Filters finds junk chats on claude.ai and deletes them in bulk, while your long working chats stay.
+Claude Cleaner with Filters finds junk chats on claude.ai and deletes them in bulk, while your long working chats stay.
 
-If you use Claude every day, the chat list fills up with one-word translations, quick fact checks, chats you opened by accident and questions you asked twice. claude.ai lets you delete them one by one or by picking titles. This extension looks inside each chat instead: how many messages it has, how long they are, whether there is code, files or tool use, how old it is.
+If you use Claude every day, the chat list fills up with one-word translations, quick fact checks, chats you opened by accident and questions you asked twice. On claude.ai you can only judge a chat by its title. This extension reads each chat and counts its messages and their length, checks for code, files and tool use, and notes how long it has gone unchanged.
 
 HOW IT WORKS
 1. Open claude.ai and click the extension icon. A panel opens over the page.
-2. Click Scan chats. Each chat is read once, and its statistics stay in your browser, so later scans only read new and changed chats.
+2. Click Scan chats. The extension reads each chat once and keeps its statistics in your browser, so the next scan reads only new and changed chats.
 3. Pick a preset such as "One-off questions" or "Old and inactive", or combine filters yourself.
-4. Look through the list. Hover the eye icon to read a chat without leaving the panel, and untick anything you want to keep.
+4. Look through the list. Hover or click the eye icon to read a chat without leaving the panel, and untick anything you want to keep.
 5. Click Delete. A JSON backup with the full text of those chats downloads first.
 
 35 FILTERS IN 6 GROUPS
 Size: your messages, Claude's replies, character counts, length of the first question, edits and regenerations.
 Time: created, last changed, days without changes, how long the conversation lasted.
 State: no reply to your last message, the same question asked again in a newer chat, unread replies, no title.
-Text: contains or doesn't contain words, in the title, the first message, your messages, the whole chat or file names; regular expressions supported.
+Text: words a chat must contain or must not contain, searched in the title, the summary, the first message, your messages, the whole chat or file names, with regular expressions if you need them. Also links in your messages and the script of the first message (Latin, Cyrillic, CJK, Arabic).
 Content: attached files, images, code blocks, artifacts, web search, browser control, MCP connectors, extended thinking, a specific tool.
-Project and model.
+Project and model: which project a chat is in, which model answered, and whether claude.ai marked it as sensitive.
 
 11 READY-MADE PRESETS
-Empty, accidental starts, one-off questions, quick lookups, quick sessions, abandoned, repeats, one-off web searches, unread replies older than a month, old and inactive, old and short. Save your own filter combinations as presets.
+Empty, accidental starts, one-off questions, quick lookups, quick sessions, abandoned, repeats, one-off web searches, unread replies older than a month, old and inactive, old and short. The built-in presets only pick chats that are outside projects. You can save your own filter combinations as presets.
 
 SAFETY
-Starred chats are never deleted. With no filter turned on, nothing is selected. Right before deleting, the extension reloads the chat list and skips chats you starred after the scan. Deletion asks for confirmation, with the focus on Cancel. The backup before deleting is on by default.
+Starred chats are never deleted. With no filter turned on, nothing is selected. Right before deleting, the extension reloads the chat list and skips chats you starred after the scan. The confirmation dialog has the focus on Cancel. The JSON backup before deleting is on by default, and if some chats can't be read for it, the extension asks again before deleting.
 
 TABLE
-Sort by any column, drag columns to reorder them, resize them, rename them, or swap them for any of 31 available columns.
+Click a header to sort, drag it to move the column, drag its edge to resize. Right-click a header to rename the column or replace it with another one. There are 31 columns to choose from.
 
 PRIVACY
-The extension talks only to claude.ai, through the session you are already signed in with. It has no servers, no analytics and no remote code. Statistics stay in your browser, and the Clear saved data button removes them. Privacy policy: https://tessermind.github.io/Claude-Cleaner-By-Filters/privacy.html
+The extension talks only to claude.ai, through the session you are already signed in with. The developer runs no server, there is no analytics, and all code ships in the package. Statistics stay in your browser until you press Clear saved data. Privacy policy: https://tessermind.github.io/Claude-Cleaner-With-Filters/privacy.html
 
 The interface is available in English, Russian, Spanish, Portuguese (Brazil), German, French, Italian, Japanese, Korean and Simplified Chinese.
 
-Guide: https://tessermind.github.io/Claude-Cleaner-By-Filters/
-Source code: https://github.com/tessermind/Claude-Cleaner-By-Filters
+Guide: https://tessermind.github.io/Claude-Cleaner-With-Filters/
+Source code: https://github.com/tessermind/Claude-Cleaner-With-Filters
 
-Claude Cleaner By Filters is an independent tool. It is not made by, endorsed by or affiliated with Anthropic. Claude is a trademark of Anthropic.
+Claude Cleaner with Filters is an independent tool. It is not made by, endorsed by or affiliated with Anthropic. Claude is a trademark of Anthropic.

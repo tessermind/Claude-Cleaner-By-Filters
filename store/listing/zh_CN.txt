@@ -1,4 +1,4 @@
-Claude Cleaner By Filters 可以找出 claude.ai 上的无用聊天并批量删除，较长的工作聊天会保留下来。
+Claude Cleaner with Filters 可以找出 claude.ai 上的无用聊天并批量删除，较长的工作聊天会保留下来。
 
 如果每天都在用 Claude，聊天列表里很快会堆满单个词的翻译、随手的事实核对、误开的聊天和问过两遍的问题。claude.ai 只能逐个删除，或者按标题挑选后删除。这个扩展程序会查看每个聊天的内容：有多少条消息、消息有多长、是否包含代码、文件或工具调用、创建了多久。
 
@@ -27,11 +27,11 @@ Claude Cleaner By Filters 可以找出 claude.ai 上的无用聊天并批量删�
 可以按任意列排序，拖动列调整顺序，调整列宽，重命名列，或者从 31 个可用列中换成其他列。
 
 隐私
-扩展程序只与 claude.ai 通信，使用的是你已经登录的会话。它没有服务器，没有统计分析，也没有远程代码。统计数据保存在浏览器中，点击“清除已保存的数据”按钮即可删除。隐私政策：https://tessermind.github.io/Claude-Cleaner-By-Filters/privacy.html
+扩展程序只与 claude.ai 通信，使用的是你已经登录的会话。它没有服务器，没有统计分析，也没有远程代码。统计数据保存在浏览器中，点击“清除已保存的数据”按钮即可删除。隐私政策：https://tessermind.github.io/Claude-Cleaner-With-Filters/privacy.html
 
 界面支持 10 种语言：英语、俄语、西班牙语、葡萄牙语（巴西）、德语、法语、意大利语、日语、韩语和简体中文。
 
-使用指南：https://tessermind.github.io/Claude-Cleaner-By-Filters/
-源代码：https://github.com/tessermind/Claude-Cleaner-By-Filters
+使用指南：https://tessermind.github.io/Claude-Cleaner-With-Filters/
+源代码：https://github.com/tessermind/Claude-Cleaner-With-Filters
 
-Claude Cleaner By Filters 是一款独立工具，并非由 Anthropic 开发，未获得 Anthropic 认可，也与 Anthropic 没有任何关联。Claude 是 Anthropic 的商标。
+Claude Cleaner with Filters 是一款独立工具，并非由 Anthropic 开发，未获得 Anthropic 认可，也与 Anthropic 没有任何关联。Claude 是 Anthropic 的商标。

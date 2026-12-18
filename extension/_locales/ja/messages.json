@@ -1,6 +1,6 @@
 {
   "extName": {
-    "message": "Claude Cleaner By Filters"
+    "message": "Claude Cleaner with Filters"
   },
   "extDescription": {
     "message": "claude.ai の不要なチャットを、サイズ・内容・日付・ツールなど 35 種類のフィルタで見つけて一括削除します。スター付きのチャットは削除しません。"

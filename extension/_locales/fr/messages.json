@@ -1,6 +1,6 @@
 {
   "extName": {
-    "message": "Claude Cleaner By Filters"
+    "message": "Claude Cleaner with Filters"
   },
   "extDescription": {
     "message": "Trouvez et supprimez en masse les chats claude.ai inutiles avec 35 filtres : taille, contenu, date, outils. Favoris préservés."

@@ -1,4 +1,4 @@
-Claude Cleaner By Filters는 claude.ai에서 쓸모없는 채팅을 찾아 한꺼번에 삭제합니다. 길게 이어 온 작업 채팅은 그대로 남습니다.
+Claude Cleaner with Filters는 claude.ai에서 쓸모없는 채팅을 찾아 한꺼번에 삭제합니다. 길게 이어 온 작업 채팅은 그대로 남습니다.
 
 Claude를 매일 쓰다 보면 채팅 목록이 한 단어 번역, 간단한 사실 확인, 실수로 연 채팅, 두 번 물어본 질문으로 가득 찹니다. claude.ai에서는 하나씩 지우거나 제목을 보고 골라서 지워야 합니다. 이 확장 프로그램은 각 채팅의 내용을 확인합니다. 메시지가 몇 개이고 얼마나 긴지, 코드나 파일, 도구 사용이 있는지, 얼마나 오래되었는지를 봅니다.
 
@@ -27,11 +27,11 @@ Claude를 매일 쓰다 보면 채팅 목록이 한 단어 번역, 간단한 사
 아무 열이나 기준으로 정렬할 수 있고, 열을 끌어서 순서를 바꾸거나 너비와 이름을 바꾸거나 31개의 열 중 다른 열로 교체할 수 있습니다.
 
 개인정보 보호
-이 확장 프로그램은 이미 로그인한 세션을 통해 claude.ai와만 통신합니다. 별도의 서버, 분석 도구, 원격 코드가 없습니다. 통계는 브라우저에 저장되며 '저장된 데이터 지우기' 버튼으로 삭제할 수 있습니다. 개인정보처리방침: https://tessermind.github.io/Claude-Cleaner-By-Filters/privacy.html
+이 확장 프로그램은 이미 로그인한 세션을 통해 claude.ai와만 통신합니다. 별도의 서버, 분석 도구, 원격 코드가 없습니다. 통계는 브라우저에 저장되며 '저장된 데이터 지우기' 버튼으로 삭제할 수 있습니다. 개인정보처리방침: https://tessermind.github.io/Claude-Cleaner-With-Filters/privacy.html
 
 인터페이스는 영어, 러시아어, 스페인어, 포르투갈어(브라질), 독일어, 프랑스어, 이탈리아어, 일본어, 한국어, 중국어 간체의 10개 언어로 제공됩니다.
 
-가이드: https://tessermind.github.io/Claude-Cleaner-By-Filters/
-소스 코드: https://github.com/tessermind/Claude-Cleaner-By-Filters
+가이드: https://tessermind.github.io/Claude-Cleaner-With-Filters/
+소스 코드: https://github.com/tessermind/Claude-Cleaner-With-Filters
 
-Claude Cleaner By Filters는 독립적인 도구입니다. Anthropic이 만들거나 보증한 것이 아니며 Anthropic과 제휴 관계도 없습니다. Claude는 Anthropic의 상표입니다.
+Claude Cleaner with Filters는 독립적인 도구입니다. Anthropic이 만들거나 보증한 것이 아니며 Anthropic과 제휴 관계도 없습니다. Claude는 Anthropic의 상표입니다.

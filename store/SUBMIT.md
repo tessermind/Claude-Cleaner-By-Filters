@@ -4,7 +4,7 @@ Dashboard: https://chrome.google.com/webstore/devconsole
 
 ## Package
 
-Upload `dist/claude-cleaner-by-filters-<version>.zip` (build it with `npm run zip`).
+Upload `dist/claude-cleaner-with-filters-<version>.zip` (build it with `npm run zip`).
 Name, short description and the toolbar title come from `extension/_locales/*/messages.json` in all 10 languages.
 
 ## Store listing tab
@@ -15,8 +15,8 @@ Name, short description and the toolbar title come from `extension/_locales/*/me
 - Store icon: `extension/icons/128.png`.
 - Screenshots (1280×800): `store/screenshots/1-table.png`, `2-preview.png`, `3-filters.png`, `4-delete.png`. They show made-up chats from `store/source/demo.html`, not real data.
 - Small promo tile (440×280): `store/promo-440x280.png`.
-- Official URL: none. Homepage URL: https://tessermind.github.io/Claude-Cleaner-By-Filters/
-- Support URL: https://github.com/tessermind/Claude-Cleaner-By-Filters/issues
+- Official URL: none. Homepage URL: https://tessermind.github.io/Claude-Cleaner-With-Filters/
+- Support URL: https://github.com/tessermind/Claude-Cleaner-With-Filters/issues
 - Mature content: No.
 
 ## Privacy practices tab
@@ -41,7 +41,7 @@ Certify all three:
 - I do not use or transfer user data for purposes that are unrelated to my item's single purpose.
 - I do not use or transfer user data to determine creditworthiness or for lending purposes.
 
-Privacy policy URL: https://tessermind.github.io/Claude-Cleaner-By-Filters/privacy.html
+Privacy policy URL: https://tessermind.github.io/Claude-Cleaner-With-Filters/privacy.html
 
 ## Distribution tab
 

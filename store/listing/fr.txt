@@ -1,4 +1,4 @@
-Claude Cleaner By Filters repère les chats inutiles sur claude.ai et les supprime en masse, tandis que vos longs chats de travail restent en place.
+Claude Cleaner with Filters repère les chats inutiles sur claude.ai et les supprime en masse, tandis que vos longs chats de travail restent en place.
 
 Si vous utilisez Claude tous les jours, la liste des chats se remplit de traductions d'un seul mot, de vérifications rapides, de chats ouverts par erreur et de questions posées deux fois. claude.ai permet de les supprimer un par un ou en sélectionnant des titres. Cette extension regarde l'intérieur de chaque chat : combien de messages il contient, leur longueur, la présence de code, de fichiers ou d'outils, et son ancienneté.
 
@@ -27,11 +27,11 @@ TABLEAU
 Triez selon n'importe quelle colonne, faites glisser les colonnes pour les réorganiser, redimensionnez-les, renommez-les ou remplacez-les par l'une des 31 colonnes disponibles.
 
 CONFIDENTIALITÉ
-L'extension communique uniquement avec claude.ai, via la session à laquelle vous êtes déjà connecté. Elle n'a ni serveurs, ni outils d'analyse, ni code distant. Les statistiques restent dans votre navigateur, et le bouton « Effacer les données enregistrées » les supprime. Politique de confidentialité : https://tessermind.github.io/Claude-Cleaner-By-Filters/privacy.html
+L'extension communique uniquement avec claude.ai, via la session à laquelle vous êtes déjà connecté. Elle n'a ni serveurs, ni outils d'analyse, ni code distant. Les statistiques restent dans votre navigateur, et le bouton « Effacer les données enregistrées » les supprime. Politique de confidentialité : https://tessermind.github.io/Claude-Cleaner-With-Filters/privacy.html
 
 L'interface est disponible en anglais, russe, espagnol, portugais (Brésil), allemand, français, italien, japonais, coréen et chinois simplifié.
 
-Guide : https://tessermind.github.io/Claude-Cleaner-By-Filters/
-Code source : https://github.com/tessermind/Claude-Cleaner-By-Filters
+Guide : https://tessermind.github.io/Claude-Cleaner-With-Filters/
+Code source : https://github.com/tessermind/Claude-Cleaner-With-Filters
 
-Claude Cleaner By Filters est un outil indépendant. Il n'est ni développé, ni approuvé par Anthropic, et n'est pas affilié à Anthropic. Claude est une marque commerciale d'Anthropic.
+Claude Cleaner with Filters est un outil indépendant. Il n'est ni développé, ni approuvé par Anthropic, et n'est pas affilié à Anthropic. Claude est une marque commerciale d'Anthropic.
